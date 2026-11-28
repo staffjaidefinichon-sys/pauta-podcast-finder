@@ -6070,5 +6070,49 @@
     "basado_en": "Tres noticias de la semana del 25-27 noviembre 2026: escalada al Chimborazo para jugar ajedrez, estudio sobre la mordida del T-Rex y erupción del basural de Castaic, California.",
     "semana": "2026-12-02",
     "estado": "en_pauta"
+  },
+  {
+    "id": "d8790618-62fe-48a8-8708-935ed30c846f",
+    "fecha_encontrada": "2026-11-28",
+    "titulo": "El chileno en la tribuna de la WWE: ¿somos el público más caótico del mundo o simplemente el más honesto con sus emociones?",
+    "gancho": "La WWE llegó a Santiago y los tendencias de Twitter ya dicen que Chile está más comprometido con la lucha libre que con cualquier otra cosa que pase hoy.",
+    "por_que_conversar": "El fenómeno de que Chile llene estadios para ver un deporte que sabe que está parcialmente guionado da para conversación infinita: ¿por qué el chileno le entrega el corazón completo a algo que sabe que es 'show'? Da para comparar con el fútbol, con la teleserie y con la política, y para preguntarse si el chileno en general prefiere el drama bien actuado a la realidad sin editar.",
+    "categoria": "observacional",
+    "basado_en": "#WWESantiago es tendencia número 3 en Chile hoy según GetDayTrends, con 16 horas de permanencia en el ranking",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "a9e6b1a4-c915-465d-bdee-69a26a75cfd0",
+    "fecha_encontrada": "2026-11-28",
+    "titulo": "¿Por qué el chileno más relajado del día siempre es el que claramente estaba haciendo algo que no debía?",
+    "gancho": "Un microbusero que va borracho, fuera de recorrido y de Uber para la Armada, y un grupo de franceses que se mete a un patrimonio sagrado durante una carrera: las noticias del día tienen un patrón.",
+    "por_que_conversar": "La acumulación de malas decisiones apiladas —cada una peor que la anterior— como fenómeno humano universal. Da para contar anécdotas de la vida chilena donde alguien en vez de frenar en la primera mala decisión, siguió sumando. El debate es: ¿en qué momento exacto una persona que va por el camino equivocado debería haberse detenido?",
+    "categoria": "observacional",
+    "basado_en": "Dos noticias del día de hoy: microbusero de Talcahuano con 1,57 y servicio pirata para la Armada; corredores franceses en el Cerro del Gigante en Tarapacá",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "7b7f28e9-297c-461c-8c83-1c1338064059",
+    "fecha_encontrada": "2026-11-28",
+    "titulo": "Pagar 47 millones de dólares por un hueso de dinosaurio y no querer que nadie sepa que fuiste tú: ¿cuál es la compra más absurda que el chileno promedio haría si tuviera plata infinita?",
+    "gancho": "Alguien acaba de pagar el equivalente a 20 estadios de fútbol por un fósil y pidió permanecer en el anonimato. El misterio no es el precio: es la vergüenza.",
+    "por_que_conversar": "El disparador perfecto para explorar los gastos absurdos que la gente hace cuando tiene plata de sobra, y qué dice eso de quiénes somos. Da para que cada uno confiese la compra más ridícula que ha hecho, escalar al '¿qué harías con 47 millones?' y terminar en una conversación filosófica sobre si el dinosaurio en el living vale la pena.",
+    "categoria": "absurdo",
+    "basado_en": "Fósil de T-Rex apodado 'Jodi' vendido por 47,3 millones de dólares en subasta en Nueva York el 28 de noviembre de 2026",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "1625d38e-aa5e-465b-8ffe-c0b33237bac0",
+    "fecha_encontrada": "2026-11-28",
+    "titulo": "Subir un volcán para jugar ajedrez, enviar cartas con maní y abrazar a un búho que te atacó: ¿el ser humano de noviembre 2026 está roto o simplemente se aburrió?",
+    "gancho": "Esta semana la humanidad escaló 6.000 metros para mover fichas, le envió comida alergénica por correo a alguien y una mujer dijo que nunca hablará mal del pájaro que la atacó. Todo real.",
+    "por_que_conversar": "Recopilación de las decisiones humanas más inexplicables de la semana como excusa para preguntar si el ser humano moderno, con todo el acceso a información del planeta, toma peores decisiones que nunca. Da para debatir si en Chile existiría alguien capaz de subir el Villarrica con un tablero de ajedrez y quién sería.",
+    "categoria": "absurdo",
+    "basado_en": "Tres noticias internacionales de los últimos 2 días: partida de ajedrez en el Chimborazo (Guinness), carta de maní en Florida, y la víctima del búho en Massachusetts que salió a defenderlo públicamente",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
   }
 ]

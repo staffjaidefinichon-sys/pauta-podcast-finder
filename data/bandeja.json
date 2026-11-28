@@ -8958,5 +8958,70 @@
     "region": "mundo",
     "semana": "2026-12-02",
     "estado": "en_pauta"
+  },
+  {
+    "id": "b98cab4b-15a5-427f-9a76-9e83186af195",
+    "fecha_encontrada": "2026-11-28",
+    "titular": "Corredores franceses irrumpen en el Cerro del Gigante de Tarapacá durante ultramaratón y la Fiscalía investiga",
+    "resumen": "Un grupo de atletas franceses que participaba en la ultramaratón 'The Speed Project ATA 2026' ingresó ilegalmente al Cerro del Gigante, sitio de patrimonio cultural en la región de Tarapacá. La Corporación Regional presentó denuncia ante el Ministerio Público y se solicitaron registros de cámaras de seguridad.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/28/indignacion-por-ingreso-de-corredores-franceses-al-cerro-del-gigante-de-tarapaca-fiscalia-investiga.shtml",
+    "por_que_humor": "Tipos que viajaron miles de kilómetros para 'conocer la cultura chilena' y lo primero que hacen es meterse donde no deben durante una carrera. Da para preguntar si el briefing de la ultramaratón decía 'respeta el patrimonio' o solo 'corre sin parar'. El absurdo de que el monumento más antiguo de Tarapacá quede interrumpido por un tipo con lycra y zapatillas de colores es de primer nivel.",
+    "categoria": "observacional",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "87d78f36-d4b3-4d46-9860-6c1f22f8a207",
+    "fecha_encontrada": "2026-11-28",
+    "titular": "Vehículo activa mina antitanque en la frontera Chile-Perú y la Fiscalía descarta restos humanos... por ahora",
+    "resumen": "En la madrugada del 27 de noviembre, un vehículo cruzó la alambrada del campo minado fronterizo cerca del Hito 16 en Arica y provocó una detonación. La Fiscalía de Fronteras confirmó que por el momento no hay restos humanos encontrados en el lugar.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-de-arica-y-parinacota/2026/11/28/fiscalia-descarta-por-ahora-hallazgo-de-restos-humanos-tras-explosion-de-mina-antitanque-en-arica.shtml",
+    "por_que_humor": "El comunicado oficial dice que descarta restos humanos '…por ahora', que es exactamente la frase que nadie quiere leer en un comunicado oficial. Da para imaginar al fiscal redactando esa oración y decidiendo que era la mejor forma de tranquilizar a la gente. Además, Chile tiene minas antitanques activas en la frontera en 2026 y la noticia es que alguien se metió igual.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "7960735c-f86d-4008-a26e-75df04776ebd",
+    "fecha_encontrada": "2026-11-28",
+    "titular": "Microbusero de Talcahuano chocó con 1,57 de alcohol en sangre, fuera de su recorrido y haciendo un 'servicio particular para la Armada'",
+    "resumen": "Un conductor de taxibús de la línea Ruta del Mar fue detenido en Talcahuano tras chocar con otro vehículo en estado de ebriedad grave. Además de los 1,57 g/l de alcohol, el hombre circulaba fuera de su recorrido habitual realizando un servicio no autorizado para personal de la Armada.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/11/28/conductor-de-micro-ebrio-choco-en-talcahuano-marco-157-en-alcotest-y-llevaba-mas-de-10-pasajeros.shtml",
+    "por_que_humor": "Un microbusero que no solo va borracho, no solo va fuera de su recorrido, sino que además estaba haciendo un taxi pirata para la Armada es un acumulado de malas decisiones digno de estudio. Da para preguntar en qué momento de la noche alguien de la Armada pensó que el Ruta del Mar era Uber Premium.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "ded59028-e7f6-4733-a943-e15c682266f2",
+    "fecha_encontrada": "2026-11-28",
+    "titular": "Un esqueleto de T-Rex en miniatura apodado 'Jodi' se vendió por 47,3 millones de dólares en subasta en Nueva York",
+    "resumen": "Un fósil raro de dinosaurio carnívoro fue rematado en Nueva York por 47,3 millones de dólares, convirtiéndose en uno de los más caros de la historia. El comprador ganador eligió permanecer en el anonimato.",
+    "fuente": "Dawn (Weekly Weird)",
+    "url": "https://dawn.com/news/2047399/the-weekly-weird",
+    "por_que_humor": "Alguien pagó 47 millones de dólares por un hueso muy grande y no quiere que nadie sepa quién fue. Da para imaginar qué hace uno con eso en el living de la casa y cómo explica la decoración cuando llegan visitas. También da para preguntar cuánto costaría el socavón de San Felipe si alguien encontrara un fósil adentro.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "5887e85a-3c09-42e6-bbfc-806c239a3bfd",
+    "fecha_encontrada": "2026-11-28",
+    "titular": "Un búho atacó repetidamente a residentes de un barrio de Massachusetts y una de las víctimas declaró que 'nunca hablaría mal de un búho' aunque la hubiera atacado",
+    "resumen": "Un búho agresivo viene atacando a vecinos del barrio de Brookline, Massachusetts. Una de las víctimas, Juliette Daily, declaró públicamente que a pesar de haber sido atacada, jamás hablaría mal del ave.",
+    "fuente": "News of the Weird / NRToday",
+    "url": "https://nrtoday.com/news-of-the-weird/article_306d5db8-92b2-4b55-81b1-b223be83c847.html",
+    "por_que_humor": "El búho atacó a esta mujer y ella salió a defenderlo públicamente. Es el nivel de amor por los animales que ningún animal pidió. Da para preguntar qué tiene que hacer un bicho para que un gringo deje de quererlo, y si en Chile alguien defendería así al queltehue que despertó el barrio a las 5am.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
   }
 ]
