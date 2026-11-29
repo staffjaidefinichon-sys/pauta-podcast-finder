@@ -9023,5 +9023,44 @@
     "region": "mundo",
     "semana": "2026-12-02",
     "estado": "en_pauta"
+  },
+  {
+    "id": "a3e1800e-d7d4-423d-9356-5e97b106f211",
+    "fecha_encontrada": "2026-11-29",
+    "titular": "Canguro escapa de granja en Iowa, cruza carreteras dos días seguidos y lo capturan con una Taser",
+    "resumen": "Un canguro joven escapó de un cerco de tres metros en el sureste de Iowa y estuvo cruzando caminos durante días. Los sheriffs tuvieron que perseguirlo y finalmente uno de ellos lo redujo con una pistola Taser para devolverlo a casa.",
+    "fuente": "A-Z Animals",
+    "url": "https://a-z-animals.com/stories/",
+    "por_que_humor": "Iowa ya tiene el burro fugado que nadie puede atrapar en su historial; ahora suma un canguro que además necesitó ser Taseado. Da para preguntar qué está pasando con la fauna de Iowa y si hay algo en el agua que hace huir a los animales.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "f90860b7-f398-490d-b056-3ce1f92f55a7",
+    "fecha_encontrada": "2026-11-29",
+    "titular": "Chilenos deportados desde EE.UU. pasaron más de 24 horas sofocados en avión varado en Bogotá sin aire acondicionado",
+    "resumen": "Cerca de 100 ciudadanos chilenos y brasileños, entre ellos niños y embarazadas, permanecieron más de 24 horas dentro de un avión de deportación del ICE varado en Bogotá sin aire acondicionado y bajo calor extremo. Según testigos, los guardias también les impedían usar los baños.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/29/hasta-hombres-lloraban-chilenos-deportados-de-eeuu-pasan-horas-sofocados-en-avion-con-falla-tecnica.shtml",
+    "por_que_humor": "El kafkismo de ser deportado y además quedar VARADO a mitad del camino durante un día entero dentro de un avión roto es el absurdo burocrático más puro: te sacan de un país, pero el otro país tampoco llega a recibirte todavía.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "271a7ffc-4329-4b5a-b83c-07ea5ef3db47",
+    "fecha_encontrada": "2026-11-29",
+    "titular": "Tres alces cruzaron el puente peatonal más grande del mundo para fauna en su primera semana de operación",
+    "resumen": "El Greenland Wildlife Overpass, el puente peatonal más grande del mundo diseñado específicamente para que los animales crucen una autopista de seis pistas, reportó sus primeros usuarios oficiales: tres alces que lo cruzaron en su primera semana. Las colisiones con fauna cayeron un 91%.",
+    "fuente": "Good Good Good",
+    "url": "https://goodgoodgood.co/articles/good-news-this-week-november-28-2026",
+    "por_que_humor": "Construyeron el puente peatonal más grande del mundo y los primeros en usarlo fueron tres alces. Da para preguntar si los alces necesitaron indicaciones o simplemente lo encontraron más cómodo que cruzar por abajo como siempre.",
+    "categoria": "curioso",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
   }
 ]

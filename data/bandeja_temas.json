@@ -6114,5 +6114,38 @@
     "basado_en": "Tres noticias internacionales de los últimos 2 días: partida de ajedrez en el Chimborazo (Guinness), carta de maní en Florida, y la víctima del búho en Massachusetts que salió a defenderlo públicamente",
     "semana": "2026-12-02",
     "estado": "en_pauta"
+  },
+  {
+    "id": "aa706b1e-9fb7-409f-b8c8-0ba3b3772e85",
+    "fecha_encontrada": "2026-11-29",
+    "titulo": "Chile en primavera: volcán rugiendo, vientos de 100 km/h en la Patagonia y fragas en el Biobío. ¿Tiene el país algún plan para los próximos tres meses o improvisa igual que siempre?",
+    "gancho": "El Nevados de Chillán rugió, Torres del Paine alcanzó 100 km/h de viento y el verano todavía no llega: ¿Chile tiene primavera o tiene guion de película catástrofe?",
+    "por_que_conversar": "La primavera chilena acumula ya episodios suficientes para una miniserie: tornados, trombas, lluvia histórica, calor récord, volcanes rugiendo y vientos patagónicos. Da para un segmento largo donde el panel repase el 'tracklist' de la primavera 2026 y vote cuál fenómeno fue el más ridículo, con el humor de que el chileno igual sale en short a la semana siguiente pensando que ya llegó el verano.",
+    "categoria": "observacional",
+    "basado_en": "Nuevos pulsos eruptivos del Nevados de Chillán + vientos de más de 100 km/h en Torres del Paine + historial de alertas climáticas extremas de octubre y noviembre 2026",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "88c4efba-076f-43ab-ad1b-66b8421870b2",
+    "fecha_encontrada": "2026-11-29",
+    "titulo": "El puñetazo a un hipopótamo como acto de amor: ¿el chileno estaría dispuesto a golpear a un animal salvaje para salvar a alguien?",
+    "gancho": "Una mujer en su luna de miel le dio un combo en el hocico a un hipopótamo y lo convenció de soltar a su marido. ¿Cuánto tiene que gustarte alguien para pegarle a un hipopótamo?",
+    "por_que_conversar": "Es el disparador de conversación más absurdo y más honesto del mes: ¿qué haría el chileno promedio si un hipopótamo muerde a alguien cercano? Da para escalar la discusión a '¿y si fuera un cocodrilo?', '¿y si no te cae tan bien esa persona?' y terminar debatiendo qué animal sería el límite definitivo donde nadie en el panel intervendría.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia viral de mujer que golpeó a hipopótamo para salvar a su marido durante luna de miel",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "eef63138-3ea5-4bba-9982-1ae2c5f6d9b5",
+    "fecha_encontrada": "2026-11-29",
+    "titulo": "Deportar gente y luego dejarla varada 24 horas en un avión roto: ¿el ser humano moderno inventó la burocracia o la burocracia inventó al ser humano?",
+    "gancho": "Te sacan de un país pero el avión de deportación queda varado en Bogotá un día entero sin aire: ni adentro ni afuera, en el limbo más concreto que existe.",
+    "por_que_conversar": "El absurdo kafkiano de los chilenos atrapados en el avión de deportación varado en Bogotá da para hablar de todos los limbos burocráticos que existen en Chile: el hombre de Valparaíso que lleva años oficialmente muerto, el barco ecuatoriano varado 7 años en Talcahuano, los 21 mil calefactores guardados en bodega. Da para construir el 'ranking del limbo chileno' y debatir si existe algún trámite en el país que tenga principio, medio y fin en el mismo año.",
+    "categoria": "observacional",
+    "basado_en": "Chilenos deportados varados más de 24 horas en avión roto en Bogotá + historial de absurdos burocráticos chilenos",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
   }
 ]
