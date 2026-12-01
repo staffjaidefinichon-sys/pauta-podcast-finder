@@ -9062,5 +9062,57 @@
     "region": "mundo",
     "semana": "2026-12-02",
     "estado": "en_pauta"
+  },
+  {
+    "id": "42e5dbbf-0859-4c76-81b3-79ea1b53ed8d",
+    "fecha_encontrada": "2026-12-01",
+    "titular": "Corredores franceses detenidos en Chile por subir al Gigante de Atacama y filmarlo todo: Francia ahora hace gestiones diplomáticas",
+    "resumen": "14 deportistas franceses que participaban en una ultramaratón de 500 km por el desierto de Atacama subieron ilegalmente al cerro Unita —donde está el Gigante de Atacama, monumento nacional— y lo publicaron ellos mismos en redes. Ahora están detenidos y la embajada de Francia se tuvo que meter.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-de-tarapaca/2026/11/30/francia-confirma-gestiones-diplomaticas-por-detencion-de-14-deportistas-en-gigante-de-tarapaca.shtml",
+    "por_que_humor": "El colmo del turista que se autoincrimina: correr 500 km por el desierto, escalar un monumento protegido y subirlo a redes antes de que llegue la policía. Da para preguntar si el sponsor les pagó la fianza y si la empresa que los auspiciaba borró el video o le puso 'me gusta'.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "60c245be-b6bb-4f6b-adf8-9d8199ca1147",
+    "fecha_encontrada": "2026-12-01",
+    "titular": "Un vuelo entre Punta Arenas y las Malvinas voló sin plan de vuelo ni contacto con nadie y Argentina armó una crisis diplomática",
+    "resumen": "Argentina denunció penalmente a los responsables de un vuelo que despegó de Punta Arenas hacia las Malvinas sin plan de vuelo, sin contactar al control aéreo argentino y sin autorización de nadie. Chile tuvo que salir a investigar qué pasó exactamente.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/11/30/argentina-denuncia-vuelo-no-autorizado-entre-punta-arenas-y-malvinas-acusa-violacion-de-su-soberania.shtml",
+    "por_que_humor": "Un avión que sencillamente voló sin avisarle a nadie como si las Malvinas fueran el aeropuerto de tu ciudad. Da para imaginar al piloto diciendo 'se me olvidó' y para preguntarse cómo en 2026 alguien todavía no sabe que las Malvinas tienen dueño en disputa.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "fee10d9c-6577-42c4-985c-7de47ec2d818",
+    "fecha_encontrada": "2026-12-01",
+    "titular": "Un maestro de Georgia viralizó el 'rincón de los pedos' en su sala de clases: una esquina designada para que los niños vayan a tirarse gases sin molestar",
+    "resumen": "Una profesora de segundo básico en Georgia, EE.UU., creó una 'estación de gas' en un rincón de su sala, señalizada con letrero de 'Zona de vientos fuertes', para que los alumnos vayan a tirarse pedos sin interrumpir la clase. El sistema no requiere pedir permiso.",
+    "fuente": "Funny Times / Today.com",
+    "url": "https://funnytimes.com/news-of-the-weird-december-2026/",
+    "por_que_humor": "La solución pedagógica más honesta de la historia: en vez de ignorar el problema, se le asigna una zona VIP. Da para preguntar si en Chile el Mineduc lo aprobaría y qué cartel le pondría el CPEIP.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "6644887c-6987-4c88-844c-6d9161f4d860",
+    "fecha_encontrada": "2026-12-01",
+    "titular": "Un burro en Georgia, EE.UU., es certificado por el Guinness como el animal con la cola más larga del mundo: casi 50 centímetros de cola",
+    "resumen": "Hope, una burra americana de raza Mammoth Jackstock en Byron, Georgia, fue certificada por el Guinness World Records como el animal con la cola más larga del mundo en su especie, con casi 50 centímetros medidos oficialmente.",
+    "fuente": "The Odd Brief / UPI",
+    "url": "https://www.theoddbrief.com/",
+    "por_que_humor": "El Guinness más específico y más improbable de la semana: la cola de un burro. Da para preguntar qué otros récords tiene la ganadería de EE.UU. que nadie pidió medir y si en Chile algún animal del campo podría competir.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "en_pauta"
   }
 ]
