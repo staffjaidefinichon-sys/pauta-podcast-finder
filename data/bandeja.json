@@ -9103,5 +9103,20 @@
     "region": "mundo",
     "semana": "2026-12-02",
     "estado": "en_pauta"
+  },
+  {
+    "id": "53d81397-18dc-4224-87bf-bb326ddb1832",
+    "fecha_encontrada": "2026-12-02",
+    "titular": "Polonia: un hombre ingresó con un monopatín eléctrico a una cancha durante un partido de fútbol",
+    "resumen": "durante el partido entre Stal Stalowa Wola y Legia de Varsovia II, correspondiente a la tercera categoría del fútbol polaco. En los minutos finales del encuentro, un hombre ingresó al campo de juego conduciendo un monopatín eléctrico y comenzó a recorrer el césped ante la sorpresa de los jugadores, el árbitro y los espectadores.",
+    "fuente": "instagram.com",
+    "url": "https://www.instagram.com/reels/DgSnLO5Ad9b/",
+    "urls_extra": [],
+    "por_que_humor": "",
+    "categoria": "otro",
+    "region": "mundo",
+    "semana": "2026-12-02",
+    "estado": "aprobada",
+    "origen": "manual"
   }
 ]
