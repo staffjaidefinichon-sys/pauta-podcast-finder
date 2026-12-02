@@ -9170,5 +9170,20 @@
     "estado": "aprobada",
     "origen": "manual",
     "orden": 2
+  },
+  {
+    "id": "e33eb677-b0e3-4231-8649-7be7755cd6c1",
+    "fecha_encontrada": "2026-12-02",
+    "titular": "Delincuente quedó colgando invertido en la reja tras entrar a una casa en Maipú",
+    "resumen": "La madrugada del lunes detuvieron en Maipú a un hombre que intentó entrar a robar a una casa en la Avenida Las Torres y quedó colgando de cabeza en la reja. Cerca de la 01:30, los dueños escucharon pedidos de ayuda y salieron. Contaron que el hombre parecía drogado, olía a alcohol y cigarro, y pedía perdón a Dios. Seguridad Ciudadana lo retuvo hasta que llegó Carabineros. Después aparecieron familiares y un conocido, que dijeron que tiene problemas mentales y que ya había entrado a otras casas durante episodios de paranoia.",
+    "fuente": "emol.com",
+    "url": "https://www.emol.com/noticias/Nacional/2026/11/30/1218638/colgando-reja-ladron-casa-maipu.html",
+    "urls_extra": [],
+    "por_que_humor": "",
+    "categoria": "otro",
+    "region": "chile",
+    "semana": "2026-12-02",
+    "estado": "aprobada",
+    "origen": "manual"
   }
 ]
