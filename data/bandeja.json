@@ -8827,7 +8827,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "aprobada",
     "urls_extra": []
   },
   {
@@ -9010,7 +9010,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "aprobada"
   },
   {
     "id": "5887e85a-3c09-42e6-bbfc-806c239a3bfd",
@@ -9101,7 +9101,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "aprobada"
   },
   {
     "id": "6644887c-6987-4c88-844c-6d9161f4d860",
