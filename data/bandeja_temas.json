@@ -6268,5 +6268,49 @@
     "basado_en": "Oxford University Press eligió 'slopaganda' (propaganda generada con IA) como la palabra del año 2026, publicado el 1 de diciembre",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "81f1e798-df23-4c72-b719-37d97c1449dc",
+    "fecha_encontrada": "2026-12-04",
+    "titulo": "Francia vs. Chile: ¿somos el único país del mundo que tiene atrapados a grupos de franceses en áreas protegidas como si fueran Pokémon?",
+    "gancho": "En pocos meses Chile lleva al menos tres capturas distintas de ciudadanos franceses en parques nacionales: los del Gigante, los de la cocinilla y los del cigarro riéndose del guardia.",
+    "por_que_conversar": "El patrón estadístico es demasiado consistente para ser coincidencia. Da para preguntar si hay algo en el turista francés que lo impulsa a ignorar las reglas justo en los lugares donde Chile las defiende con más ferocidad, si la embajada ya tiene un abogado de guardia en Punta Arenas, y si Chile debería cobrar una 'tasa de desobediencia turística' por persona detenida.",
+    "categoria": "observacional",
+    "basado_en": "Tres incidentes en menos de dos meses con turistas franceses detenidos en parques nacionales chilenos (Gigante de Tarapacá, cocinilla en Torres del Paine, cigarros en Torres del Paine)",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "d27e6f0f-9307-459a-9b56-b19f61087181",
+    "fecha_encontrada": "2026-12-04",
+    "titulo": "El gato que viajó mil kilómetros en una caja de Amazon, el emu en la carretera y la cabra perseguida por la policía: ¿los animales del mundo ya aprendieron a usar la infraestructura humana mejor que nosotros?",
+    "gancho": "En los últimos tres días un gato hizo un viaje de Amazon, un emu intentó cruzar una autopista y una cabra anónima le ganó la carrera a pie a la policía del estado de Washington.",
+    "por_que_conversar": "El patrón semanal de animales metiéndose en sistemas diseñados para humanos —logística, carreteras, fuerzas del orden— es ya una categoría de humor propia. Da para preguntar qué animal chileno sería el más probable en colarse en un sistema institucional, y si el Transantiago tiene protocolo para cuando sube una cabra.",
+    "categoria": "absurdo",
+    "basado_en": "Tres noticias internacionales de los últimos 2-3 días: gato en caja Amazon (UPI), emu en carretera de El Paso (UPI), cabra perseguida por policía de Washington (UPI)",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "2b58de08-a070-4248-af0a-94baff51b456",
+    "fecha_encontrada": "2026-12-04",
+    "titulo": "Jugar videojuegos con la mente ya es real: si mañana se pudiera hacer cualquier trámite chileno solo pensando, ¿cuál elegiríamos y cuál saldría peor?",
+    "gancho": "Yale logró que la gente controle videojuegos con el cerebro en menos de una hora. El próximo paso lógico: la renovación del carnet de identidad mental.",
+    "por_que_conversar": "La tecnología cerebro-computador da para un segmento de humor observacional sobre los trámites y sistemas chilenos más absurdos: si pudieras hacer el COMPIN, la revisión técnica o el registro civil solo con pensar, ¿qué pensamiento accidental lo echaría a perder? Da para imaginar al chileno promedio haciendo trámites mentales mientras piensa en otra cosa y firmando algo sin querer.",
+    "categoria": "observacional",
+    "basado_en": "Estudio de Yale publicado esta semana sobre interfaz cerebro-computador para videojuegos (Science Daily, dic 2026)",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "d78ddacb-eca4-47de-b820-d794f2e9e71b",
+    "fecha_encontrada": "2026-12-04",
+    "titulo": "Nos están robando el cielo: si Chile tiene los mejores telescopios del mundo y SpaceX lo va a llenar de satélites, ¿qué otros recursos únicos del país estamos perdiendo sin darnos cuenta?",
+    "gancho": "El astrónomo más famoso de Chile acaba de decir que le están tapando el cielo con internet satelital, y la ironía es que ese internet llega a los lugares más remotos del país.",
+    "por_que_conversar": "El chiste mayor es el intercambio: el país renuncia a tener el cielo más limpio del planeta para que alguien en la Patagonia pueda ver TikTok. Da para listar qué otras cosas únicas y silenciosas de Chile se están perdiendo por razones igual de absurdas, y para imaginar el debate entre el astrónomo y el ingeniero de SpaceX que diseñó el plan.",
+    "categoria": "observacional",
+    "basado_en": "Declaración viral del astrónomo José Maza sobre Starlink y el futuro de la astronomía en Chile (Megatiempo, dic 2026)",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]
