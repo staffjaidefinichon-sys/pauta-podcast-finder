@@ -9380,5 +9380,44 @@
     "region": "chile",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "1df22d3f-8504-4162-aafc-7dbe842137c3",
+    "fecha_encontrada": "2026-12-05",
+    "titular": "Paracaidista inglesa erró el aterrizaje, quedó colgada en un árbol y se puso a sacar fotos mientras esperaba a los bomberos",
+    "resumen": "Cathy, una paracaidista en Humberside, Inglaterra, falló su punto de aterrizaje y terminó atrapada en la copa de un árbol. En vez de entrar en pánico, sacó fotos desde arriba mientras llegaban los bomberos de Scunthorpe a rescatarla. Salió ilesa.",
+    "fuente": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/04/skydiver-rescued-tree-humberside-england/4091796407923",
+    "por_que_humor": "El problema de caer en el árbol equivocado tiene solución: hacerse un álbum de fotos mientras esperas. Es la actitud más británica posible ante una emergencia, y da para imaginar qué capta uno desde ahí arriba que vale la pena documentar.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "1e39248e-baab-4157-8b0e-4a68fd6d72f1",
+    "fecha_encontrada": "2026-12-05",
+    "titular": "Un carrito de Super Mario original de NES se vendió por casi 97 mil dólares en subasta, batiendo récord",
+    "resumen": "Un ejemplar sellado del videojuego original de Super Mario Bros para NES fue rematado en subasta por 96.875 dólares, estableciendo un nuevo récord de precio para ese título. El cartucho estaba en estado impecable.",
+    "fuente": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/11/25/super-mario-bros-heritage-auctions/8461795632257/",
+    "por_que_humor": "Casi cien mil dólares por un cartucho de NES que cualquier abuela tiró a la basura en 1998. Da para preguntar qué otros objetos 'inútiles' de los 90 están guardados en algún cajón chileno esperando ser redescubiertos como tesoros.",
+    "categoria": "curioso",
+    "region": "mundo",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "9ca498b5-5331-43a9-8dc5-7d1744a0bad1",
+    "fecha_encontrada": "2026-12-05",
+    "titular": "Cruce de un misterio: criatura sin pelo captada en un barrio de San Diego que nadie sabe qué es",
+    "resumen": "Residentes del barrio Mission Hills en San Diego filmaron a un animal callejero sin pelo de aspecto absolutamente perturbador moviéndose por las calles. Los expertos en vida silvestre creen que es un mapache o perro con sarna severa, pero la criatura ya generó teorías sobre el chupacabra.",
+    "fuente": "Coast to Coast AM / WGY",
+    "url": "https://wgy.iheart.com/featured/coast-to-coast-am/content/2026-12-04-this-weeks-weird-news-12426/",
+    "por_que_humor": "Un animal que tiene perplejo a todo un barrio de California y que los expertos describen como 'probablemente un mapache' es el WTF animal más puro de la semana. Da para preguntar si en Chile el chupacabra sería así de pelado o si acá tiene mejor look.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]

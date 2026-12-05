@@ -6312,5 +6312,49 @@
     "basado_en": "Declaración viral del astrónomo José Maza sobre Starlink y el futuro de la astronomía en Chile (Megatiempo, dic 2026)",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "5c9311b3-1786-46a6-ad04-319fb0cc950e",
+    "fecha_encontrada": "2026-12-05",
+    "titulo": "Chile como la trampa perfecta para turistas franceses: ¿por qué los galos no pueden parar de meterse en problemas en nuestros parques?",
+    "gancho": "En menos de un mes, Chile ha detenido a tres grupos distintos de franceses en áreas protegidas: uno dañó geoglifos, otro cocinó en Torres del Paine y el último fumó y se rio en la cara del guardia. Ya es una saga.",
+    "por_que_conversar": "La pregunta no es por qué se portan mal, sino por qué Chile se convirtió en el destino favorito para que los turistas franceses sean noticia. Da para debatir si existe algo en la cultura gala que choca frontalmente con la chilena, si las multas son lo suficientemente intimidantes, y cuál sería el próximo parque donde aparece el cuarto grupo.",
+    "categoria": "observacional",
+    "basado_en": "Tres casos de turistas franceses detenidos en parques chilenos en menos de 30 días, trending en redes durante la primera semana de diciembre 2026.",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "5d3c6370-90cc-4816-b36a-9953977c5536",
+    "fecha_encontrada": "2026-12-05",
+    "titulo": "El Récord Guinness como proyecto de vida: si alguien camina 8 km haciendo malabares con golf y otro pasa 93 horas planchando, ¿cuál sería el récord más chileno posible?",
+    "gancho": "Hay personas en el mundo que dedican meses a entrenar para ser el mejor humano haciendo algo que nadie pidió que se hiciera. Ese es un estilo de vida.",
+    "por_que_conversar": "La semana trajo un guinness de malabares con golf, una copa mundial de sirenas y una paracaidista que sacó fotos desde el árbol donde quedó atascada. Da para imaginar qué récord absurdo pero específico podría romper el chileno promedio, y si la categoría 'mayor cantidad de palta en un solo sándwich' ya existe o hay que crearla.",
+    "categoria": "absurdo",
+    "basado_en": "Récord Guinness de hombre indio caminando casi 8 km con pelota de golf en equilibrio sobre dos palos (UPI, 3 dic 2026) + Copa Mundial de Sirenas en China + paracaidista atascada en árbol.",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "f7ebc05a-2781-4f7e-ab11-3955c1c48b72",
+    "fecha_encontrada": "2026-12-05",
+    "titulo": "El código QR como ruleta rusa tecnológica: ¿el chileno escanea cualquier cosa sin saber adónde va a terminar?",
+    "gancho": "Las impresoras Xerox del Reino Unido mandaron a cientos de empleados a un sitio porno chino sin que nadie lo supiera durante semanas. Eso pasa cuando escaneás sin mirar.",
+    "por_que_conversar": "Chile tiene QR en las mesas de los restaurantes, en las micros, en los paraderos, en las boletas y en las murallas. Da para preguntar cuántas veces el chileno escanea un código sin saber a dónde va, qué es lo peor que le podría aparecer y si existe algún límite de confianza ciega en ese cuadradito negro.",
+    "categoria": "observacional",
+    "basado_en": "Escándalo de impresoras Xerox en UK con QR que redirigía a sitio porno chino (UPI, 1 dic 2026), fenómeno cotidiano de los códigos QR en Chile.",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "6def568f-961e-4c29-b061-5b99d2473d23",
+    "fecha_encontrada": "2026-12-05",
+    "titulo": "El tesoro guardado en el cajón: si un cartucho de Mario que la abuela tiró casi valía 100 mil dólares, ¿qué cosa 'basura' de los 90 tiene el chileno en algún clóset que podría ser una fortuna?",
+    "gancho": "Un cartucho de NES sellado se vendió por casi cien mil dólares. Alguien tiene uno igual en una caja de cartón bajo la cama.",
+    "por_que_conversar": "El patrón se repite: la piedra del tope que era un meteorito, el trozo de templo griego de adorno en Viña, el cartucho de Mario en el cajón. Da para el clásico debate chileno sobre qué tiene guardado que no sabe que vale algo, si el VHS del mundial 98 califica como patrimonio y qué haría con la plata si encontrara el tesoro.",
+    "categoria": "curioso",
+    "basado_en": "Subasta récord de cartucho de Super Mario original (UPI, nov 2026) + patrón de noticias previas aprobadas sobre tesoros ocultos en casas chilenas.",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]
