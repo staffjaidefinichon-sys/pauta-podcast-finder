@@ -6356,5 +6356,49 @@
     "basado_en": "Subasta récord de cartucho de Super Mario original (UPI, nov 2026) + patrón de noticias previas aprobadas sobre tesoros ocultos en casas chilenas.",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "26bc6ec0-48bd-4d9a-8a88-be049a6c6165",
+    "fecha_encontrada": "2026-12-06",
+    "titulo": "El lobo marino como nuevo señor feudal de las costaneras chilenas: ¿en qué momento el animal dejó de ser 'pintoresco' y se convirtió en un problema que nadie quiere resolver?",
+    "gancho": "Un lobo marino mató a un perro en Valdivia a metros de la Feria Fluvial y la Armada simplemente no fue.",
+    "por_que_conversar": "Chile tiene lobos marinos atacando perros, 13 playas cerradas por medusas y una ballena en Puerto Montt, todo en el mismo fin de semana. Da para preguntar si el mar chileno está en modo 'toma tu espacio de vuelta', si Sernapesca existe realmente o es un organismo teórico, y cuál es el animal marino que más impunemente ocupa espacios humanos en el país.",
+    "categoria": "observacional",
+    "basado_en": "Ataque de lobo marino en costanera de Valdivia + 13 playas cerradas por fragatas portuguesas + avistamiento de ballena en Puerto Montt, todo en diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "16304ee8-568e-484b-8214-b771d7a4722f",
+    "fecha_encontrada": "2026-12-06",
+    "titulo": "Chile inaugura la temporada de playas con todo cerrado: ¿somos el único país donde el verano empieza con más prohibiciones que el invierno?",
+    "gancho": "Primer fin de semana de diciembre: 13 playas cerradas, lobo marino en la costanera y una ballena de fondo. Bienvenidos al verano chileno.",
+    "por_que_conversar": "Mientras medio Chile llega a la playa con la sombrilla lista, la realidad es una cadena de carteles de 'prohibido bañarse'. Da para hacer el inventario de todos los motivos por los que Chile cierra sus playas (medusas, contaminación, marejadas, lobos marinos, fragatas) y preguntar si existe algún año en que la temporada de playas empiece sin contratiempos, o si el chileno ya lo tiene asumido como parte del ritual.",
+    "categoria": "observacional",
+    "basado_en": "Prohibición de 13 playas por fragatas portuguesas + lobo marino en Valdivia, primeros días de diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "bd258188-e5b4-4f33-bde9-46dad2b952e2",
+    "fecha_encontrada": "2026-12-06",
+    "titulo": "El Spotify te dijo dónde vive tu alma gemela: ¿el chileno estaría dispuesto a cruzar el continente por una persona que escuchó lo mismo que tú 46 veces?",
+    "gancho": "Un colombiano vio que su gemelo musical vivía en Talca y lanzó una campaña para encontrarlo. ¿Viajarías tú?",
+    "por_que_conversar": "Spotify Wrapped 2026 trajo el 'Audio Twin' y de repente hay gente dispuesta a viajar miles de kilómetros por una persona que escuchó la misma canción. Da para debatir si compartir gustos musicales es suficiente base para una relación, qué pasa si el chileno en cuestión resulta ser de gustos completamente distintos en persona, y si Talca es el destino romántico más improbable o el más honesto del continente.",
+    "categoria": "observacional",
+    "basado_en": "Viral de colombiano buscando a su Audio Twin de Spotify en Talca, publicado el 6 de diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "2ea13b64-d5d4-46e3-958d-7cdc4cae3de9",
+    "fecha_encontrada": "2026-12-06",
+    "titulo": "El condón pirata, el tigre fugado y Batman en la autopista: ¿el mundo de diciembre 2026 decidió terminar el año de la manera más caótica posible?",
+    "gancho": "En la misma semana: condones falsos en las farmacias, un tigre come-hombres suelto en India y Batman caminando por una autopista checa.",
+    "por_que_conversar": "El cierre de año siempre trae un inventario absurdo de cosas que nadie anticipó. Da para hacer el ranking de los WTF de la semana, preguntar si el mundo está colapsando o simplemente siempre fue así y ahora hay más cámaras, y terminar debatiendo cuál de estas tres noticias es la más difícil de explicarle a alguien sin que piense que estás mintiendo.",
+    "categoria": "absurdo",
+    "basado_en": "ISP alerta por condones sin registro + tigre fugado en Chennai + Batman en autopista checa, primera semana de diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]
