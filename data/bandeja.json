@@ -9549,5 +9549,57 @@
     "region": "mundo",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "adcc312d-6735-4edd-b91b-bb252f570551",
+    "fecha_encontrada": "2026-12-08",
+    "titular": "Asistentes protagonizaron pelea a golpes durante la Caravana Navideña de Coca-Cola en Concepción mientras los niños esperaban los camiones iluminados",
+    "resumen": "Un enfrentamiento entre asistentes estalló en plena vía pública en Concepción mientras familias con niños aguardaban el paso de los icónicos camiones navideños de Coca-Cola. El momento fue captado en video y se viralizó en redes sociales.",
+    "fuente": "24horas.cl",
+    "url": "https://www.24horas.cl/regiones/zona-centro/biobio/chileno-gana-segunda-etapa-de-la-vuelta-al-biobio-2026",
+    "por_que_humor": "Chile logró convertir el momento más cursi y familiar del año —esperar los camiones navideños con luces— en una pelea callejera. Da para preguntar qué parte del espíritu navideño se perdió exactamente y si Papá Noel vio el video.",
+    "categoria": "observacional",
+    "region": "chile",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "038c4737-41a3-4a19-937f-a7fd49025c63",
+    "fecha_encontrada": "2026-12-08",
+    "titular": "Murderer escapes 'high-security' prison by swapping places with her daughter during a visit",
+    "resumen": "Una mujer condenada por homicidio logró escapar de una prisión de alta seguridad intercambiando identidad con su hija durante una visita. La hija quedó detenida en su lugar mientras la madre se daba a la fuga.",
+    "fuente": "Oddee",
+    "url": "https://www.oddee.com/murderer-escapes-high-security-prison-by-swapping-places-with-her-daughter/",
+    "por_que_humor": "El plan de fuga más absurdo y más tierno a la vez: tu hija se queda presa voluntariamente para que tú escapes. Da para imaginar cómo fue la conversación familiar previa y si la hija tenía algo en agenda ese fin de semana.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "472d0409-62e1-4f14-acf2-29fa30ea5722",
+    "fecha_encontrada": "2026-12-08",
+    "titular": "Familia chilena entierra cadáver equivocado",
+    "resumen": "Una familia en Chile sepultó por error los restos de una persona que no era su familiar. El caso expone fallos en la cadena de identificación del Servicio Médico Legal y se viralizó como uno de los episodios burocráticos más kafkianos del año.",
+    "fuente": "NoticiaWTF",
+    "url": "https://noticiawtf.com/familia-chilena-entierra-cadaver-equivocado/",
+    "por_que_humor": "Chile logró el error burocrático definitivo: entregar el muerto equivocado. Da para preguntar cuántos formularios hay que llenar para devolver un cadáver y si existe la opción de 'cambio o devolución' en el SML.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "4528f48e-e611-4eff-a3cc-63dcf1f0fb52",
+    "fecha_encontrada": "2026-12-08",
+    "titular": "Cops find man asleep behind wheel, on drugs, with car full of exotic animals",
+    "resumen": "Policías de EE.UU. detuvieron a un hombre que dormía al volante bajo los efectos de drogas y al revisar el auto encontraron que el vehículo estaba lleno de animales exóticos. El caso generó una avalancha de reacciones en redes.",
+    "fuente": "Oddee",
+    "url": "https://www.oddee.com/cops-find-man-asleep-behind-wheel-on-drugs-with-car-full-of-exotic-animals/",
+    "por_que_humor": "El hombre tenía todo: drogas, sueño y un zoológico portátil. Da para preguntar cuál fue el animal que más sorprendió al policía y si el conductor tenía algún plan de destino para todo el zoológico.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]
