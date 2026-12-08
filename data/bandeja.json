@@ -9510,5 +9510,44 @@
     "region": "mundo",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "ec92f5df-eaf3-4b69-b347-ee1715352dde",
+    "fecha_encontrada": "2026-12-07",
+    "titular": "Chofer de micro drogado alucina con 'la Cathy', zigzaguea para atropellarla y finalmente grita '¡Sálganse todos que voy a chocar!'",
+    "resumen": "Un microbusero en Santiago comenzó a alucinar en pleno recorrido, gritando que iba a atropellar a una mujer llamada 'Cathy' que veía en la calle. Los pasajeros iban en silencio sin saber qué hacer; incluso había una pareja de extranjeros que no entendía nada. Terminó intentando atropellar a sus colegas y a Carabineros en un terminal de Maipú.",
+    "fuente": "La Cuarta",
+    "url": "https://www.lacuarta.com/chile/noticia/salganse-todos-que-voy-a-chocar-habla-mujer-que-viajo-con-chofer-drogado-y-revela-insolita-reaccion-de-pasajeros/",
+    "por_que_humor": "El relato de los pasajeros callados, sufriendo en silencio mientras el conductor alucina con 'la Cathy', es el WTF más puro de la micro chilena: nadie se baja porque afuera tampoco hay locomoción. Da para imaginar qué pensó la pareja de extranjeros que no entendía nada.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "6e92ccbd-3fb9-4f8a-b748-25804b4d26d8",
+    "fecha_encontrada": "2026-12-07",
+    "titular": "Carabineros detiene a hombre en San Bernardo que llevaba una pistola camuflada como lápiz Parker y 51 cartuchos en el bolso",
+    "resumen": "Un joven de 23 años fue detenido en el límite de San Bernardo y El Bosque durante un patrullaje preventivo. Al ser consultado por el objeto hallado en su bolso, aseguró que se trataba de un lápiz marca Parker. Era un arma de fuego con 51 municiones.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/07/parecia-un-simple-lapiz-carabineros-descubre-insolita-arma-y-51-cartuchos-en-san-bernardo.shtml",
+    "por_que_humor": "La defensa de 'es un lápiz Parker' ante Carabineros con el arma en la mano es el argumento más optimista del año. Da para preguntar qué otro artículo escolar podría esconder armamento y si el estuche tenía goma de borrar también.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "61ecc418-06cd-48b7-a54b-dad6f1902d7d",
+    "fecha_encontrada": "2026-12-07",
+    "titular": "México aprobó por unanimidad una ley que reconoce a los animales como 'seres sintientes' con protección legal equiparable a la de las personas",
+    "resumen": "El Congreso mexicano aprobó una ley histórica de bienestar animal que reconoce a los animales como seres capaces de sentir, incluye a los 'perros comunitarios' cuidados por barrios enteros, y exige al Estado priorizar su adopción y rehabilitación antes que el sacrificio.",
+    "fuente": "Good Good Good",
+    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026",
+    "por_que_humor": "México le dio derechos legales a los animales la misma semana en que Chile seguía debatiendo quién se queda con el gato en los divorcios. Da para preguntar si en Chile el perro del vecino ya puede interponer un recurso de protección por los fuegos artificiales de Año Nuevo.",
+    "categoria": "observacional",
+    "region": "mundo",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]

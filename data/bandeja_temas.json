@@ -6400,5 +6400,49 @@
     "basado_en": "ISP alerta por condones sin registro + tigre fugado en Chennai + Batman en autopista checa, primera semana de diciembre 2026",
     "semana": "2026-12-09",
     "estado": "en_pauta"
+  },
+  {
+    "id": "660bda6e-2461-4336-9d1e-cc71d9959df6",
+    "fecha_encontrada": "2026-12-07",
+    "titulo": "El microbusero chileno como cápsula de supervivencia: ¿qué hace el pasajero cuando el chofer empieza a alucinar y no hay dónde bajarse?",
+    "gancho": "Un chofer que alucina con 'la Cathy', los pasajeros en silencio y una pareja de turistas que no entiende nada: bienvenidos a la micro de Santiago.",
+    "por_que_conversar": "El caso del microbusero drogado de Maipú abre el tema eterno del pasajero chileno atrapado en situaciones imposibles donde no puede bajarse, no puede reclamar y no puede hacer nada. Da para contar anécdotas de micros, debatir el instinto de supervivencia chileno y preguntarse qué hace exactamente la persona que va al lado cuando esto ocurre.",
+    "categoria": "observacional",
+    "basado_en": "Noticia viral del chofer drogado en Santiago que alucina con 'la Cathy' en diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "abd48729-9230-417b-b059-d53bfb814851",
+    "fecha_encontrada": "2026-12-07",
+    "titulo": "Chile en diciembre: Cabalgata Navideña con pelea, OVNI en el Valle del Elqui y un lápiz Parker que era una pistola. ¿El país tiene guion de serie de comedia o improvisa?",
+    "gancho": "En la misma semana: un alcalde alerta por un OVNI que era pelusa en el celular, una pelea en el desfile navideño con niños mirando y un tipo que jura que su arma era un lápiz.",
+    "por_que_conversar": "El absurdo chileno de diciembre 2026 viene concentrado: cada una de estas historias sería el plato fuerte de cualquier semana normal, pero en Chile llegan todas juntas antes de las fiestas. Da para preguntar si existe algún mes donde el país se comporte con normalidad o si diciembre es simplemente la temporada alta del caos.",
+    "categoria": "absurdo",
+    "basado_en": "Tres noticias chilenas simultáneas de la primera semana de diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "894fb2f4-a3f1-4be8-a347-5c2f00c5d128",
+    "fecha_encontrada": "2026-12-07",
+    "titulo": "Los animales están resolviendo sus problemas mejor que nosotros: dos gorilas inventan la escalera humana, una yegua sobrevive un pozo séptico y los peces de Seattle mueren electrocutados por un puente que hicimos nosotros",
+    "gancho": "Mientras dos gorilas coordinan trabajo en equipo sin PowerPoint, el ser humano construye un puente que electrocuta ríos enteros y ni se da cuenta.",
+    "por_que_conversar": "La semana trajo gorilas cooperando con más criterio que cualquier reunión de empresa, un caballo sobreviviendo lo imposible y un puente humano que lleva meses matando peces sin que nadie lo arregle. Da para el eterno debate de si los animales están evolucionando más rápido que nosotros y qué diría el pez de 130 años del Missouri si supiera lo que pasa en Seattle.",
+    "categoria": "absurdo",
+    "basado_en": "Noticias de gorilas cooperando, yegua en pozo séptico y puente de Seattle electrocutando peces, diciembre 2026",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "3c100839-7560-4525-8085-ece06880b56f",
+    "fecha_encontrada": "2026-12-07",
+    "titulo": "México le da derechos a los animales mientras Chile debate quién se queda con el gato: ¿somos el único país donde el sistema legal avanza más rápido para las mascotas que para las personas?",
+    "gancho": "México aprobó por unanimidad que los animales son seres sintientes con protección legal. Chile llegó a la Corte Suprema para definir la custodia de un gato en un divorcio. Algo no cuadra.",
+    "por_que_conversar": "El contraste entre la ley mexicana que reconoce hasta a los 'perros comunitarios del barrio' y los litigios chilenos donde la Corte Suprema falla por gatos en divorcios da para un segmento largo: ¿cuándo un animal tiene más abogados que tú? ¿qué derechos tendría el perro del vecino si viviera en México? ¿y el lobo marino que mordió al perro en Valdivia quién lo defiende?",
+    "categoria": "observacional",
+    "basado_en": "Ley de bienestar animal de México aprobada en diciembre 2026 y tendencia de noticias sobre animales con protección legal en Chile",
+    "semana": "2026-12-09",
+    "estado": "en_pauta"
   }
 ]
