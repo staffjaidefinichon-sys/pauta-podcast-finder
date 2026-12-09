@@ -9470,7 +9470,7 @@
     "categoria": "curioso",
     "region": "chile",
     "semana": "2026-12-09",
-    "estado": "en_pauta"
+    "estado": "aprobada"
   },
   {
     "id": "437546d6-ce12-4dd1-9ca4-c2356dc0f565",
@@ -9535,7 +9535,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-09",
-    "estado": "en_pauta"
+    "estado": "aprobada"
   },
   {
     "id": "61ecc418-06cd-48b7-a54b-dad6f1902d7d",
@@ -9587,7 +9587,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-09",
-    "estado": "en_pauta",
+    "estado": "aprobada",
     "urls_extra": []
   },
   {
