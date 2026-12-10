@@ -8339,7 +8339,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "urls_extra": [],
     "orden": 6
   },
@@ -8653,7 +8653,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "orden": 8
   },
   {
@@ -8720,7 +8720,7 @@
     "categoria": "otro",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "origen": "manual",
     "orden": 1
   },
@@ -8736,7 +8736,7 @@
     "categoria": "otro",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "origen": "manual",
     "orden": 2
   },
@@ -8752,7 +8752,7 @@
     "categoria": "otro",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "origen": "manual",
     "orden": 3
   },
@@ -8768,7 +8768,7 @@
     "categoria": "otro",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "origen": "manual",
     "orden": 5
   },
@@ -8784,7 +8784,7 @@
     "categoria": "otro",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta",
+    "estado": "descartada",
     "origen": "manual",
     "orden": 4
   },
@@ -8799,7 +8799,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "7e8b2a97-6a1e-41ee-99d2-8467a3e5000c",
@@ -8827,7 +8827,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "47a71df4-e0b6-46d8-a622-90cc918e4d4e",
@@ -8840,7 +8840,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "3d4c51c6-2976-4422-bde0-db99df2617b6",
@@ -8853,7 +8853,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "5fc165ef-6595-4211-8626-becdccb8b984",
@@ -8866,7 +8866,7 @@
     "categoria": "observacional",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "ec2a36cb-dcc6-4ec7-8cc4-706cb79d526b",
@@ -8879,7 +8879,7 @@
     "categoria": "observacional",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "a88a4ba3-c783-4304-8702-79e6913d759c",
@@ -8906,7 +8906,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "730bfd75-3a12-42e7-b3e2-8a7f39f5a83d",
@@ -8919,7 +8919,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "ee817235-bfd2-401e-98e2-5d4094c0d705",
@@ -8932,7 +8932,7 @@
     "categoria": "observacional",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "6afc9ffb-8b0b-4c37-be09-e2e38c201a20",
@@ -8945,7 +8945,7 @@
     "categoria": "curioso",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "b98cab4b-15a5-427f-9a76-9e83186af195",
@@ -8958,7 +8958,7 @@
     "categoria": "observacional",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "87d78f36-d4b3-4d46-9860-6c1f22f8a207",
@@ -8971,7 +8971,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "7960735c-f86d-4008-a26e-75df04776ebd",
@@ -8984,7 +8984,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "ded59028-e7f6-4733-a943-e15c682266f2",
@@ -9012,7 +9012,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "a3e1800e-d7d4-423d-9356-5e97b106f211",
@@ -9025,7 +9025,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "f90860b7-f398-490d-b056-3ce1f92f55a7",
@@ -9038,7 +9038,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "271a7ffc-4329-4b5a-b83c-07ea5ef3db47",
@@ -9051,7 +9051,7 @@
     "categoria": "curioso",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "42e5dbbf-0859-4c76-81b3-79ea1b53ed8d",
@@ -9064,7 +9064,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "60c245be-b6bb-4f6b-adf8-9d8199ca1147",
@@ -9077,7 +9077,7 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "fee10d9c-6577-42c4-985c-7de47ec2d818",
@@ -9105,7 +9105,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "53d81397-18dc-4224-87bf-bb326ddb1832",
@@ -9197,7 +9197,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "e7cf64d6-69fe-4ea9-b850-289d32188b29",
@@ -9210,7 +9210,7 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-02",
-    "estado": "en_pauta"
+    "estado": "descartada"
   },
   {
     "id": "5317bf59-44cd-49be-a318-6f5ac866941e",
@@ -9677,5 +9677,96 @@
     "semana": "2026-12-09",
     "estado": "aprobada",
     "origen": "manual"
+  },
+  {
+    "id": "8213e397-21e9-4fb0-9f08-e3b27876e8db",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "Descubren escorpión nuevo en el Atacama que brilla azul verdoso bajo luz ultravioleta… y solo vive en dos volcanes del altiplano chileno",
+    "resumen": "Científicos identificaron una nueva especie de escorpión, el Brachistosternus ascotan, a casi 4.000 metros de altura en la zona volcánica de Ascotán-Ollagüe, Antofagasta. El bicho mide cuatro centímetros, brilla intensamente bajo luz UV y quizás solo exista en ese rincón del planeta.",
+    "fuente": "24horas.cl / PLOS One",
+    "url": "https://www.24horas.cl/internacional/deutsche-welle/descubren-nueva-especie-escorpion-desconocido-ciencia-atacama",
+    "por_que_humor": "Chile tiene el desierto más seco del mundo y en vez de no tener nada, esconde un escorpión brillante que nadie sabía que existía viviendo en dos volcanes específicos como si fuera el amo de un penthouse exclusivo. Da para preguntar qué otro bicho fluorescente tiene el norte escondido y si el Atacama es un zoológico secreto de criaturas de ciencia ficción.",
+    "categoria": "curioso",
+    "region": "chile",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "412a6334-73a3-49f6-8756-6bd54e115757",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "75% de los turistas que entran a Campos de Hielo en la Patagonia lo hacen ilegalmente según informe de Conaf",
+    "resumen": "Un informe de Conaf reveló que tres de cada cuatro turistas que ingresan a Campo de Hielo Patagónico Sur mediante agencias extranjeras lo hace sin autorización, cruzando por pasos no habilitados. La cifra salió a la luz junto con una polémica por ejercicios militares argentinos e italianos en territorio chileno.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/09/alerta-por-soberania-en-campo-de-hielo-piden-sesion-secreta-por-incursion-militar-y-turistas-ilegales.shtml",
+    "por_que_humor": "Chile tiene uno de los paisajes más remotos e inaccesibles del planeta y aun así el 75% de los turistas que llegan simplemente se saltan la aduana como si entraran a un parque de diversiones sin ticket. Da para preguntar qué parte de 'campo de hielo patagónico' suena a 'aquí nadie te va a ver'.",
+    "categoria": "observacional",
+    "region": "chile",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "9512feb2-2407-4bfb-9998-c9a258c79777",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "Un meteorito atravesó el techo de la casa de una mujer en Estados Unidos y ella lo donó a un museo",
+    "resumen": "Un meteorito cayó literalmente dentro de la casa de Sherrie James, atravesando el techo. Después de decidir qué hacer con un pedazo del espacio exterior caído en su living, optó por donarlo a un museo.",
+    "fuente": "Oddee",
+    "url": "https://www.oddee.com/meteorite-crashed-into-womans-house-she-donated-it-to-a-museum/",
+    "por_que_humor": "El hombre que usaba su meteorito de tope de puerta ya era absurdo, pero esta mujer lo supera: le cae el universo encima, lo recoge, y en vez de venderlo decide donarlo. Da para el eterno debate chileno de '¿qué harías tú con 50 millones de dólares que te cayeron del cielo?' — literalmente.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "2d86b6a7-cc78-42f4-a3d5-9cc1ebdccba7",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "Una muñeca supuestamente poseída fue donada a un museo paranormal en Bolivia y los 'expertos' detectaron algo inquietante",
+    "resumen": "Una joven boliviana donó a un museo paranormal una muñeca a la que atribuye comportamientos extraños. Los expertos del museo aseguran haber detectado algo perturbador en el objeto, aunque no especificaron qué exactamente.",
+    "fuente": "Telemundo / Noticias",
+    "url": "https://www.telemundo.com/shows/al-rojo-vivo/internacional/video/una-muneca-supuestamente-poseida-llega-a-un-museo-paranormal-en-bolivia-tmvo13252016",
+    "por_que_humor": "Bolivia tiene un museo paranormal al que la gente le dona muñecas poseídas como si fuera el Goodwill del más allá. Los 'expertos' detectaron 'algo inquietante' sin decir exactamente qué, que es la frase más conveniente de la historia del periodismo sobrenatural. Da para preguntar si el museo tiene seguro por daños demoniacos.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "3811dde8-7f21-4c2d-988a-d668049b1497",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "Petroglifos de más de 2.000 años descubiertos en la costa de Tocopilla: uno podría representar lobos marinos",
+    "resumen": "Investigadores encontraron 47 evidencias arqueológicas en la costa de Tocopilla, entre ellas un petroglifo que los expertos creen podría representar lobos marinos, lo que indicaría que las comunidades costeras del norte de Chile tenían vínculos rituales con el mar hace más de dos milenios.",
+    "fuente": "Hoy Chile",
+    "url": "https://hoychile.cl/",
+    "por_que_humor": "Chile lleva milenios con lobos marinos en la costa y ya en la antigüedad alguien sintió la necesidad de grabarlos en piedra, probablemente también frustrado porque se comían los pescados. Da para imaginar que el petroglifo no es un ritual sagrado sino la primera denuncia vecinal de la historia.",
+    "categoria": "curioso",
+    "region": "chile",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "46d3626a-8568-4b84-9bfc-ad94f7393615",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "India desplegó drones térmicos, comandos armados y cabras vivas como cebo para atrapar un tigre fugado de un zoológico en Tamil Nadu",
+    "resumen": "Las autoridades de Tamil Nadu, India, movilizaron un operativo masivo para localizar a un tigre escapado, incluyendo drones con visión térmica, commandos armados y cabras colocadas como carnada en distintos puntos de la zona. El animal seguía sin ser capturado al cierre de los reportes.",
+    "fuente": "Yahoo Noticias / EFE",
+    "url": "https://es-us.noticias.yahoo.com/noticias-06-diciembre-2026-mediod%C3%ADa-110025711.html",
+    "por_que_humor": "India montó un operativo de película de acción para atrapar un tigre y la estrategia incluía 'poner cabras de cebo'. Las cabras no pidieron participar en el operativo y nadie preguntó su opinión. Da para preguntar si las cabras eran voluntarias y si alguien les explicó el plan antes de dejarlas solas en el bosque.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "264deee0-1356-44b9-9d9b-f027942325fa",
+    "fecha_encontrada": "2026-12-10",
+    "titular": "Crimen perfecto descubierto en Corea del Sur: científicos usaron IA para detectar rastros de coronavirus en murciélagos disecados guardados en museos durante décadas",
+    "resumen": "Investigadores aplicaron inteligencia artificial a muestras de murciélagos conservadas en colecciones de museos y lograron detectar indicios de coronavirus en ejemplares que llevaban décadas almacenados, abriendo preguntas sobre el origen de enfermedades en animales silvestres.",
+    "fuente": "Yahoo Noticias / EFE",
+    "url": "https://es-us.noticias.yahoo.com/noticias-04-diciembre-2026-mediod%C3%ADa-110025210.html",
+    "por_que_humor": "La IA ya no solo genera imágenes falsas o escribe tareas: ahora escanea murciélagos muertos guardados en vitrinas de museo para buscar pandemias escondidas. Da para preguntar si existe algún sótano de museo en Chile con animales polvorientos que nadie ha revisado y qué sorpresas tendrían adentro.",
+    "categoria": "curioso",
+    "region": "mundo",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
   }
 ]
