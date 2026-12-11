@@ -6510,5 +6510,38 @@
     "basado_en": "Informe de Conaf publicado esta semana sobre acceso irregular al Campo de Hielo Patagónico Sur",
     "semana": "2026-12-16",
     "estado": "en_pauta"
+  },
+  {
+    "id": "bde55127-75af-424e-be24-6560ed9f7806",
+    "fecha_encontrada": "2026-12-11",
+    "titulo": "El Gran Hermano chileno como nuevo laboratorio de conducta humana: ¿qué dice de nosotros que sea tendencia nacional a las 3 de la mañana?",
+    "gancho": "El país que tiene un volcán, un Nobel y los mejores astrónomos del mundo está despierto hasta las 3 AM discutiendo si Rodolfo merecía ser eliminado.",
+    "por_que_conversar": "Gran Hermano CHV, MasterChef y #DesastreEnLaCocina dominan las tendencias de Twitter Chile en las últimas 24 horas, compitiendo en volumen con noticias mundiales reales. Da para hablar de por qué el chileno se engancha más con el drama de un reality que con cualquier otra cosa, si existe una fórmula secreta en estos programas para hackear el cerebro nacional, y cuál sería el reality chileno definitivo que lo paralizaría todo.",
+    "categoria": "observacional",
+    "basado_en": "Tendencias Twitter Chile 10-11 diciembre 2026: #GranHermanoCHV, #MasterChefEliminacion y #DesastreEnLaCocina en el top 5 nacional durante toda la madrugada",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "a4903f07-526e-46b1-a19f-66d668abca43",
+    "fecha_encontrada": "2026-12-11",
+    "titulo": "El crimen que se autoboicotea: ¿el delincuente chileno moderno es su propio peor enemigo?",
+    "gancho": "Robaron $175 millones en cigarrillos y lo primero que hicieron fue celebrar en casa con toda la evidencia adentro.",
+    "por_que_conversar": "La banda del camión de cigarrillos que se fue a festejar antes de esconder el botín es la última entrega de una saga larga: el que se quedó dormido en el drive-through con animales exóticos, el hombre con la pistola disfrazada de lápiz Parker, el que denunció en la comisaría y terminó detenido él. Da para hacer un ranking de los planes más contraproducentes del año y para preguntar si existe algún momento en la historia del crimen chileno donde alguien haya dicho 'espera, pensemos esto mejor'.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia del 10 dic 2026: banda detenida celebrando robo de camión de cigarrillos en El Bosque, sumada al patrón recurrente de delincuentes que se autodelatan en Chile",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "f02eb0d1-d867-4ce9-89dd-88fefafe2340",
+    "fecha_encontrada": "2026-12-11",
+    "titulo": "Pagar millones por algo que no puedes usar, llevarte o tocar: ¿el coleccionismo de lujo es el hobby más absurdo inventado por la humanidad?",
+    "gancho": "Alguien va a pagar millones por la espada de Napoleón… pero Francia le va a decir que se queda en Francia.",
+    "por_que_conversar": "La espada de Napoleón que no puedes sacar del país se suma al T-Rex de 47 millones que nadie sabe quién compró, al cartucho de Mario que casi valía 100 mil dólares y al meteorito que la señora donó al museo en vez de quedárselo. Da para preguntar cuál es el objeto más ridículo por el que el chileno promedio gastaría una fortuna si tuviera plata infinita, y si existe alguna diferencia real entre el coleccionista millonario y el que guarda sachets de azúcar del McDonald's.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia del 10 dic 2026: subasta de la espada de Napoleón en París con cláusula de permanencia en Francia, más el contexto de subastas absurdas recientes",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
   }
 ]
