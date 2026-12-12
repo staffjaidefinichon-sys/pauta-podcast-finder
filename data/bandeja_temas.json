@@ -6543,5 +6543,49 @@
     "basado_en": "Noticia del 10 dic 2026: subasta de la espada de Napoleón en París con cláusula de permanencia en Francia, más el contexto de subastas absurdas recientes",
     "semana": "2026-12-16",
     "estado": "en_pauta"
+  },
+  {
+    "id": "48b02556-6a5d-4f9a-a585-fa167da1a961",
+    "fecha_encontrada": "2026-12-12",
+    "titulo": "El apagón de diciembre en Chile: ¿somos el único país donde el verano se estrena con corte de luz y semáforos muertos?",
+    "gancho": "El almanaque dice diciembre, el asado está prendido y la SEC dice que no hay luz en 45 mil casas.",
+    "por_que_conversar": "El patrón se repite cada año: Chile estrena la temporada de calor con alguna catástrofe eléctrica, hídrica o climática que nadie anticipó. Da para contar anécdotas de apagones históricos, para debatir quién aguanta más sin luz (el santiaguino vs. el chileno de regiones) y para preguntar si alguien en Chile tiene generador propio y por qué razón exactamente.",
+    "categoria": "observacional",
+    "basado_en": "Corte de luz masivo en RM y O'Higgins en diciembre 2026 por sistema frontal",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "1030d152-0deb-4c38-b857-9f0e271d6aaa",
+    "fecha_encontrada": "2026-12-12",
+    "titulo": "El Récord Guinness como proyecto de vida: armar 4.784 Legos en 5 horas, amasar fideos con los pies, hielos en la boca… ¿cuál sería el récord más ridículamente chileno posible?",
+    "gancho": "Mientras tú dormías, un canadiense armaba 4.784 piezas de Lego a toda velocidad para que quedara en la historia de la humanidad.",
+    "por_que_conversar": "El Guinness de esta semana abre el debate eterno: ¿qué te tiene que pasar en la vida para decidir que tu legado es armar Lego más rápido que nadie? Da para inventar en vivo el récord más absurdamente chileno posible —el que come más sopaipillas en la cola del banco, el que espera más años en la lista de vivienda, el que da más vueltas al Mall— y para preguntar si el récord sirve como línea en el CV.",
+    "categoria": "absurdo",
+    "basado_en": "Récord Guinness del set Lego Star Destroyer armado en 5 horas, sumado a la tendencia de récords cada vez más específicos e inútiles",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "e1870edb-4253-459c-b9f8-0ec5408c9127",
+    "fecha_encontrada": "2026-12-12",
+    "titulo": "GameStop intentó vender 14.000 juegos viejos por 100 millones de dólares en eBay y la propia plataforma les bajó el cartel sin dar explicaciones: ¿el mercado de nostalgia es el negocio más absurdo del siglo?",
+    "gancho": "Un cartucho viejo de Nintendo que tu mamá tiró a la basura en 1998 hoy podría costarte el sueldo de un año.",
+    "por_que_conversar": "La subasta de GameStop abre el debate más doloroso para el chileno promedio: ¿cuánto valdría hoy todo lo que tiraste, perdiste o te robaron de chico? Da para hablar de los cartuchos del Atari, los cassettes de los 90, el Tamagotchi que enterraste en el jardín y el Mugen que tenía 10.000 juegos piratas. También da para preguntarse qué cosas tienen los chilenos guardadas en cajas que podrían ser una fortuna.",
+    "categoria": "absurdo",
+    "basado_en": "Subasta viral de GameStop en eBay que llegó a 100 millones de dólares y fue eliminada por 'violación de política' sin especificar",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "2d8e6ec6-ee69-4db8-9bf6-a5925b97c5fb",
+    "fecha_encontrada": "2026-12-12",
+    "titulo": "El animal que sabe exactamente adónde ir: el burro que entra solo a comprar, el zorro blanco que pasea meses por Nueva York, el caimán que inspecciona jardines… ¿los animales ya se mueven mejor por la ciudad que nosotros?",
+    "gancho": "Un burro entró solo a un local de Florida a buscar snacks. Sin mapa, sin GPS, sin Google Maps.",
+    "por_que_conversar": "La acumulación de animales esta semana navegando con total confianza la infraestructura humana —solos, sin dueño, sin multas— da para un debate absurdo: ¿en qué momento los animales aprendieron a moverse en ciudad y los humanos seguimos perdidos? Da para imaginar qué animal suelto paralizaría Santiago, qué haría el inspector de Transantiago ante un burro en el metro y si el caimán de Texas presentó alguna oferta por el jardín que inspeccionó.",
+    "categoria": "absurdo",
+    "basado_en": "Noticias de esta semana: burro solo en Florida, zorros blancos sueltos semanas en Nueva York, caimán en patio de Texas",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
   }
 ]
