@@ -6587,5 +6587,38 @@
     "basado_en": "Noticias de esta semana: burro solo en Florida, zorros blancos sueltos semanas en Nueva York, caimán en patio de Texas",
     "semana": "2026-12-16",
     "estado": "en_pauta"
+  },
+  {
+    "id": "5545d44a-3a79-4e4e-89cf-6a8a1ad16750",
+    "fecha_encontrada": "2026-12-13",
+    "titulo": "El taxista chileno que cobra lo que le da la gana: ¿el pasajero extranjero en Chile tiene precio fijo o precio 'según la cara'?",
+    "gancho": "Un fiscal ecuatoriano —alguien cuyo trabajo es exactamente perseguir delitos— fue estafado en taxi en Providencia y nadie vio el problema hasta que llegó la PDI.",
+    "por_que_conversar": "El taxi chileno tiene fama continental de cobrar 'a ojo' al extranjero, pero hacerlo con un funcionario de justicia es el nivel máximo de confianza en uno mismo. Da para contar anécdotas propias de estafas de taxi, comparar con otros países y preguntar si el turista en Chile debería venir con calculadora o con abogado.",
+    "categoria": "observacional",
+    "basado_en": "Noticia viral de taxista que cobró casi un millón de pesos a fiscal ecuatoriano por carrera de $9.000 en Providencia, diciembre 2026",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "e1876193-bc54-47c2-bd52-51172b8fba05",
+    "fecha_encontrada": "2026-12-13",
+    "titulo": "El récord Guinness de los 1.597 pepinillos: ¿por qué los seres humanos de 2026 se coordinan mejor para disfrazarse de verdura que para cualquier otra cosa?",
+    "gancho": "Casi 1.600 personas en Filadelfia se pusieron un disfraz de pepinillo y batieron un récord mundial. Nadie preguntó por qué.",
+    "por_que_conversar": "El récord Guinness de la semana no es el más útil ni el más impresionante de la historia, pero consiguió reunir a más gente en un solo lugar que muchas marchas. Da para debatir qué récord absurdo podría batir Chile si se lo propusiera —la mayor concentración de personas comiendo cazuela, el grupo más grande cantando Soda Stereo, los más vestidos de huaso en un Líder— y si el chileno tiene la disciplina suficiente para no llegar tarde.",
+    "categoria": "absurdo",
+    "basado_en": "Récord mundial en Filadelfia de 1.597 personas disfrazadas de pepinillo, diciembre 2026, y tendencia global de récords Guinness cada vez más específicos e inútiles",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "ae1bde2a-f01b-4ff9-ba56-f71414972b5b",
+    "fecha_encontrada": "2026-12-13",
+    "titulo": "El auto autónomo en Santiago: si una IA tiene que aprender a manejar sola en Chile, ¿cuánto tiempo le toma entender que la luz amarilla significa 'acelera'?",
+    "gancho": "Tesla puso su primer auto sin conductor en las calles de Santiago y nadie sabe si el auto está aprendiendo a manejar o Santiago lo está corrompiendo.",
+    "por_que_conversar": "El auto autónomo fue diseñado para ambientes con reglas claras y conductores predecibles. Santiago es exactamente lo contrario. Da para listar todas las situaciones chilenas que ningún algoritmo podría anticipar: el microbús que frena sin señal, el peatón que cruza en rojo, la feria que ocupa dos pistas, el perro que duerme en el semáforo y el vecino que dobla desde el carril del lado. ¿Cuántas horas de entrenamiento necesita la IA para sobrevivir una hora en Alameda?",
+    "categoria": "observacional",
+    "basado_en": "Primeras pruebas de vehículos autónomos Tesla en Chile, diciembre 2026, y la cultura vial chilena como fenómeno reconocido",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
   }
 ]
