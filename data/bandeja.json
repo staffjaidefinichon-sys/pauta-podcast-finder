@@ -9781,7 +9781,8 @@
     "categoria": "absurdo",
     "region": "chile",
     "semana": "2026-12-16",
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "orden": 1
   },
   {
     "id": "2bd0fcff-000b-4e9e-aee7-a712bfd1600c",
@@ -10002,7 +10003,8 @@
     "categoria": "observacional",
     "region": "chile",
     "semana": "2026-12-16",
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "orden": 3
   },
   {
     "id": "abdebfd6-cc5c-417d-aa06-6a9bd28591fb",
@@ -10162,7 +10164,8 @@
     "region": "chile",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "origen": "manual"
+    "origen": "manual",
+    "orden": 2
   },
   {
     "id": "92b3d53b-509c-443d-826a-75826df407db",
