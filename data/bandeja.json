@@ -10171,5 +10171,22 @@
     "region": "mundo",
     "semana": "2026-12-16",
     "estado": "en_pauta"
+  },
+  {
+    "id": "1ee24ccc-f893-48d8-9e58-daa83af05dec",
+    "fecha_encontrada": "2026-12-14",
+    "titular": "Nos dejaron\": Las despedidas más buscadas en Google durante 2026\"",
+    "resumen": "Google reveló sus tendencias de búsqueda de 2026, que incluyen la categoría \"nos dejaron\": las 10 celebridades más buscadas en Chile tras su fallecimiento. Texto de la imagen:  Gaspi , Oliver Tree, Fernando Kliche, Andrés Caniulef Y JB The Voice. Chuck Norris, Eric Dane, Sebastián Lelio, Hayden Panettiere, Dolly Parton.",
+    "fuente": "instagram.com",
+    "url": "https://www.instagram.com/p/Dg0dkV1HWW8/?bqrl=cXd0ZzliZmh0cmVn&img_index=1",
+    "urls_extra": [
+      "https://chocale.cl/2026/12/del-mundial-a-los-therian-que-buscaron-los-chilenos-en-google-durante-el-2026/"
+    ],
+    "por_que_humor": "",
+    "categoria": "otro",
+    "region": "chile",
+    "semana": "2026-12-16",
+    "estado": "aprobada",
+    "origen": "manual"
   }
 ]
