@@ -9730,7 +9730,7 @@
     "semana": "2026-12-16",
     "estado": "aprobada",
     "urls_extra": [],
-    "orden": 2
+    "orden": 3
   },
   {
     "id": "3811dde8-7f21-4c2d-988a-d668049b1497",
@@ -9849,7 +9849,7 @@
     "region": "mundo",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "orden": 3
+    "orden": 1
   },
   {
     "id": "f61fe3aa-3100-4e80-81d4-ebd4aec31d7c",
@@ -10006,7 +10006,7 @@
     "region": "chile",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "orden": 3
+    "orden": 2
   },
   {
     "id": "abdebfd6-cc5c-417d-aa06-6a9bd28591fb",
@@ -10169,7 +10169,7 @@
     "semana": "2026-12-16",
     "estado": "aprobada",
     "origen": "manual",
-    "orden": 2
+    "orden": 3
   },
   {
     "id": "92b3d53b-509c-443d-826a-75826df407db",
@@ -10185,7 +10185,7 @@
     "semana": "2026-12-16",
     "estado": "aprobada",
     "origen": "manual",
-    "orden": 1
+    "orden": 2
   },
   {
     "id": "cb967930-bf4f-4bba-829e-9fad45c17f7b",
