@@ -9729,7 +9729,8 @@
     "region": "mundo",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "urls_extra": []
+    "urls_extra": [],
+    "orden": 2
   },
   {
     "id": "3811dde8-7f21-4c2d-988a-d668049b1497",
@@ -9847,7 +9848,8 @@
     "categoria": "absurdo",
     "region": "mundo",
     "semana": "2026-12-16",
-    "estado": "aprobada"
+    "estado": "aprobada",
+    "orden": 3
   },
   {
     "id": "f61fe3aa-3100-4e80-81d4-ebd4aec31d7c",
@@ -10122,7 +10124,8 @@
     "region": "mundo",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "urls_extra": []
+    "urls_extra": [],
+    "orden": 5
   },
   {
     "id": "58a8c788-c041-440f-bc7e-008a89f243b2",
@@ -10181,7 +10184,8 @@
     "region": "mundo",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "origen": "manual"
+    "origen": "manual",
+    "orden": 1
   },
   {
     "id": "cb967930-bf4f-4bba-829e-9fad45c17f7b",
@@ -10196,6 +10200,7 @@
     "region": "mundo",
     "semana": "2026-12-16",
     "estado": "aprobada",
-    "origen": "manual"
+    "origen": "manual",
+    "orden": 4
   }
 ]
