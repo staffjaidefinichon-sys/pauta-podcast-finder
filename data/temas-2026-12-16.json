@@ -1,5 +1,49 @@
 [
   {
+    "id": "f1e2fa1f-7e15-4a34-9e9a-9571aa6caa29",
+    "fecha_encontrada": "2026-12-16",
+    "titulo": "Pañales para adultos en la fiesta de Año Nuevo: ¿hasta dónde llega la ingeniería japonesa del 'no interrumpir la celebración' y qué haría el chileno en su lugar?",
+    "gancho": "En Japón los adultos usan pañales en Año Nuevo para no perderse ni un segundo de la fiesta. En Chile el equivalente es desaparecer al baño 40 minutos y volver como si nada.",
+    "por_que_conversar": "El contraste entre la solución japonesa (tecnología aplicada a la comodidad social extrema) y la solución chilena (improvisación total, 'ya vuelvo') da para un segmento largo sobre cómo cada cultura resuelve el problema de la vejiga en contexto festivo. Da también para listar los trucos más creativos que el chileno promedio ha usado para no perderse algo importante en una fiesta.",
+    "categoria": "absurdo",
+    "basado_en": "Tendencia viral en Japón de adultos usando pañales en fiestas de Año Nuevo, reportada en Weird AF News diciembre 2026",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "ef9fa324-7389-4491-8f56-c27723995757",
+    "fecha_encontrada": "2026-12-16",
+    "titulo": "Chile en diciembre: 32 grados en el norte, lluvia en el centro, pingüino surfista en Iquique y un árbol centenario quemado en la Patagonia. ¿El país tiene verano o tiene guion?",
+    "gancho": "El primer día del verano oficial encontró a Chile con temperaturas tropicales en un extremo, lluvia en otro, y un hincha preso por incendiar patrimonio natural para celebrar un gol.",
+    "por_que_conversar": "Chile arranca la temporada más esperada del año con el caos climático más completo de su historia reciente: da para preguntar cómo se prepara el chileno promedio para 'el verano' cuando el verano no existe como concepto unificado y para listar los eventos más absurdos con los que el país ha inaugurado diciembre en la última década.",
+    "categoria": "observacional",
+    "basado_en": "Coexistencia de calor extremo, lluvia y noticias caóticas registradas en Chile el 15-16 de diciembre de 2026",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "0604a08f-b96b-4ded-8766-e346915abff0",
+    "fecha_encontrada": "2026-12-16",
+    "titulo": "El robot que se tiró por las escaleras por estrés laboral: ¿los chilenos llegan a ese punto antes o después que una máquina?",
+    "gancho": "Un robot funcionario en Corea del Sur fue encontrado destruido al pie de una escalera tras ser visto 'girando en círculos' — y el municipio canceló la compra de un segundo robot como medida de duelo.",
+    "por_que_conversar": "Si una máquina diseñada para soportar jornadas interminables llegó al límite antes de que nadie lo notara, da para preguntar cuándo fue la última vez que el chileno promedio 'giró en círculos' antes de un trámite. También da para debatir si el robot tiene derecho a finiquito, si puede apelar ante la Inspección del Trabajo y qué cartel le ponen en el ataúd de cartón.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia viral del robot suicidado en municipalidad de Gumi, Corea del Sur, y tendencia en Oddee diciembre 2026",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "837fff2e-de83-4c98-b189-08ba74b25a4e",
+    "fecha_encontrada": "2026-12-16",
+    "titulo": "El adulto cara de palo navideño que engaña a la caridad: ¿el chileno tiene un límite moral o simplemente 'aprovecha el sistema'?",
+    "gancho": "Una mujer adulta recibió 70 regalos haciéndose pasar por niña en Correos de Chile, y el ejecutivo de la empresa salió a defenderla diciendo que 'un PlayStation es un regalo legítimo'.",
+    "por_que_conversar": "El caso abre el debate sobre el límite entre viveza criolla y cara de palo puro: ¿en qué punto el 'aprovechar lo que hay' se convierte en un robo disfrazado de Navidad? Da para listar las estrategias más creativas que el chileno usaría para colar un regalo adulto en una campaña infantil y para preguntar si Correos de Chile tiene algún filtro o simplemente confía en la bondad humana.",
+    "categoria": "observacional",
+    "basado_en": "Viralización del caso de la mujer que abusó de la campaña Apadrina un Sueño de Correos de Chile, diciembre 2026",
+    "semana": "2026-12-16",
+    "estado": "en_pauta"
+  },
+  {
     "id": "0247dabf-0bfd-4ab5-bbc1-380e0f40eae8",
     "fecha_encontrada": "2026-12-16",
     "titulo": "El hincha de fútbol como agente de caos involuntario: si celebrar un título ya incluye incendiar un árbol centenario en la Patagonia, ¿cuál es el límite del festejo chileno?",
