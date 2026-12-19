@@ -6851,5 +6851,49 @@
     "basado_en": "Detención de cuatro chilenos en Copenhague tras robo de joyería (18 de diciembre 2026)",
     "semana": "2026-12-23",
     "estado": "en_pauta"
+  },
+  {
+    "id": "a1a21faf-8fbe-4511-bed4-02f080112eb4",
+    "fecha_encontrada": "2026-12-19",
+    "titulo": "El GPS como nueva deidad del chileno moderno: ¿somos el único país donde la gente sigue al teléfono aunque los lleve directo al bosque nevado?",
+    "gancho": "24 personas distintas siguieron el mismo GPS hacia el mismo camino forestal en una nevada y ninguna dijo 'oye, esto pinta mal'.",
+    "por_que_conversar": "El GPS como fe ciega es un fenómeno universal pero especialmente chileno: el Waze que te manda por la cuesta de Lo Barnechea, la app que te hace dar tres vueltas al mismo block, el 'recalculando' en la Panamericana. Da para contar anécdotas de desastres de navegación, para preguntar hasta qué punto el chileno confía más en el teléfono que en sus propios ojos y para imaginar qué ruta le daría el GPS a un turista que quiere llegar a Putre.",
+    "categoria": "observacional",
+    "basado_en": "Noticia del 15 de diciembre donde 24 conductores en Oregon quedaron atrapados en un camino forestal nevado por seguir todos la misma ruta alternativa del GPS.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "a95a4051-62c2-49ae-aaa2-a95679843bc0",
+    "fecha_encontrada": "2026-12-19",
+    "titulo": "El animal más atrevido del vecindario: ¿en qué momento los bichos del mundo dejaron de tener miedo a los humanos y empezaron a invadir sofás, autopistas y entrevistas en vivo?",
+    "gancho": "Un león marino bloqueó una autopista californiana, se acomodó en el sofá de una casa ajena y quedó 'ileso e imperturbable'; los alces de Alaska interrumpen noticiosones navideños y pelean con luces enredadas en los cuernos.",
+    "por_que_conversar": "Es el tema del año: los animales que ya no huyen, sino que ocupan espacios humanos con total descaro. Da para hacer el ranking de los animales más caradura del planeta (el león marino que se acuesta en el sofá, el alce que interrumpe la tele, el burro de Florida que entra solo a comprar), para preguntar qué animal sería el más atrevido si apareciera en Santiago y para debatir si el lobo marino de Valdivia que mordió al perro ya tenía este nivel de confianza.",
+    "categoria": "absurdo",
+    "basado_en": "Noticias del 16-18 de diciembre del león marino en la autopista de California y los alces peleando enredados en luces navideñas en Alaska.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "f3914b84-dd38-402a-a383-2b1de71c6627",
+    "fecha_encontrada": "2026-12-19",
+    "titulo": "El coleccionista chileno: si un tipo en New Jersey tiene 7.009 dispensadores de Pez y eso es un récord mundial, ¿qué está acumulando el chileno promedio sin saber que podría ser famoso?",
+    "gancho": "7.009 cabezas de plástico con resorte: ese es el logro de vida de alguien, y Guinness le dio un trofeo.",
+    "por_que_conversar": "El coleccionismo absurdo como espejo de lo que la gente valora de verdad. Da para preguntar qué cosa ridícula guarda cada uno en su casa que podría ser récord mundial (chapitas, fósforos de hoteles, bolsas del supermercado), para debatir si la abuela que guarda tupperwares vacíos es la coleccionista más comprometida de la familia, y para imaginar qué récord Guinness podría batir un chileno promedio sin entrenamiento: ¿el que más veces ha dicho 'estamos bien'? ¿el que tiene más marraquetas viejas en el freezer?",
+    "categoria": "observacional",
+    "basado_en": "Noticia del hombre de New Jersey con 7.009 dispensadores de Pez que batió su propio récord Guinness, publicada en UPI el 17 de diciembre.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "9545cb3e-8649-4c91-a768-0d06916abdaa",
+    "fecha_encontrada": "2026-12-19",
+    "titulo": "Chile inaugura el verano con fragatas portuguesas, tiburones blancos potenciales y mayonesa casera letal: ¿el océano y los propios vecinos son ahora la mayor amenaza para el bañista chileno?",
+    "gancho": "El país prohibió 13 playas por medusas venenosas, ahora avisan de tiburones blancos en Coquimbo y un brote de mayo casera ya dejó 23 afectados en Vicuña: y el verano acaba de empezar.",
+    "por_que_conversar": "Chile tiene el don de inaugurar cada temporada con una catástrofe diferente, pero este año el combo es especialmente generoso. Da para hacer el ranking de los peligros más absurdos del verano chileno, para preguntar qué tiene que pasar para que el chileno decida no ir a la playa y para debatir cuál es más peligroso: la fragata portuguesa, el tiburón o la mayo de la tía que estuvo dos horas al sol.",
+    "categoria": "absurdo",
+    "basado_en": "Noticias chilenas de diciembre 2026: prohibición de playas por fragatas portuguesas, alerta de tiburones blancos en Coquimbo y brote por mayonesa casera en Vicuña.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
   }
 ]
