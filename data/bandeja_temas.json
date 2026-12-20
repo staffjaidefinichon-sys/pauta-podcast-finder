@@ -6895,5 +6895,27 @@
     "basado_en": "Noticias chilenas de diciembre 2026: prohibición de playas por fragatas portuguesas, alerta de tiburones blancos en Coquimbo y brote por mayonesa casera en Vicuña.",
     "semana": "2026-12-23",
     "estado": "en_pauta"
+  },
+  {
+    "id": "86f09aaf-ff56-4e29-9df9-e7fcefa35558",
+    "fecha_encontrada": "2026-12-20",
+    "titulo": "Las gaviotas viajaron 10.000 km para llegar a Chile y lo primero que hicieron fue caerse del cielo: ¿el país es el peor destino migratorio del mundo?",
+    "gancho": "Si tú cruzas medio planeta buscando un lugar mejor y lo primero que te pasa al llegar es desmayarte en la calle, algo está muy mal con el destino.",
+    "por_que_conversar": "El episodio de Placilla abre la puerta a hablar de Chile como destino que defrauda a quien llega con expectativas: turistas franceses presos, capibaras tailandeses más cómodos que visitantes humanos, y ahora gaviotas que se rinden apenas aterrizan. Da para un segmento de humor observacional sobre qué tan bien (o mal) recibe Chile a sus visitantes, sean humanos o animales.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia viral del 18-19 de diciembre 2026: gaviotas de Franklin se desploman en Placilla de Peñuelas, Valparaíso, sin causa clara confirmada por el SAG.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "e6435179-2995-44fd-ab4d-3cf1ec06a67b",
+    "fecha_encontrada": "2026-12-20",
+    "titulo": "Pasajeros que encierran solos al malo del vuelo y luego sale humo: ¿el chileno tiene instinto de justicia colectiva o somos el país de 'yo no me meto'?",
+    "gancho": "En el avión, 200 personas se pusieron de acuerdo para resolver un problema sin que nadie se lo pidiera. En el microbús chileno, nadie hace nada aunque el chofer vaya mirando el teléfono.",
+    "por_que_conversar": "El contraste entre la acción colectiva espontánea del vuelo y la clásica inacción chilena ante el caos cotidiano da para un debate con humor: ¿cuándo sí y cuándo no interviene el chileno? ¿Qué tiene que pasar para que alguien diga algo en la micro, en el supermercado o en la fila del banco? El límite entre el héroe anónimo y el 'no es mi problema'.",
+    "categoria": "observacional",
+    "basado_en": "Noticia del 10 de diciembre 2026: pasajeros de vuelo encierran a viajero conflictivo en baño del avión durante 3 horas hasta que sale humo.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
   }
 ]
