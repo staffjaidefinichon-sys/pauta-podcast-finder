@@ -6917,5 +6917,49 @@
     "basado_en": "Noticia del 10 de diciembre 2026: pasajeros de vuelo encierran a viajero conflictivo en baño del avión durante 3 horas hasta que sale humo.",
     "semana": "2026-12-23",
     "estado": "en_pauta"
+  },
+  {
+    "id": "2e1a923f-3f9f-416c-bfa7-31ee3496ea33",
+    "fecha_encontrada": "2026-12-21",
+    "titulo": "El GPS como nueva religión del ser humano moderno: ¿en qué momento le entregamos el control total a un teléfono y dejamos de mirar por la ventana?",
+    "gancho": "24 personas siguieron al GPS hacia un bosque nevado en plena tormenta. Ninguna cuestionó nada.",
+    "por_que_conversar": "La historia de Oregon es el disparador perfecto para hablar de un fenómeno universal y muy chileno: la devoción ciega al teléfono. Da para contar anécdotas de personas que el GPS mandó a un río, a un callejón sin salida en el centro o directo al Cajón del Maipo a las 11 de la noche. La pregunta de fondo es cuándo exactamente dejamos de confiar en nosotros mismos y le entregamos el volante a un algoritmo que no tiene idea de que está nevando.",
+    "categoria": "observacional",
+    "basado_en": "Noticia de Oregon donde 24 conductores siguieron el GPS hasta quedar varados en un bosque nevado (diciembre 2026) + fenómeno universal cotidiano",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "2e0c1a5b-914a-48aa-a1f5-32e66a31ede8",
+    "fecha_encontrada": "2026-12-21",
+    "titulo": "El contrabando más específico de Chile: ¿qué cosas cruzan la frontera que nunca imaginarías que alguien se tomaría el trabajo de pasar ilegalmente?",
+    "gancho": "Un hombre arriesgó la cárcel para pasar 17.100 huevos de Bolivia a Chile. Manejando curado.",
+    "por_que_conversar": "El huevo de contrabando es el WTF perfecto para abrir un tema más amplio: qué tan absurdo se vuelve el mercado informal en la frontera norte de Chile. Da para hablar de los productos más insólitos que cruzan la cordillera, comparar el riesgo con el valor del producto ('¿cuánto cuesta un huevo boliviano para que valga la cárcel?') y para preguntarse si existe algún producto chileno que los bolivianos pasen de contrabando al revés.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia del 21 de diciembre 2026: chofer detenido con 17.100 huevos de contrabando en Tarapacá + fenómeno del comercio informal fronterizo chileno",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "a595ef04-f608-4182-8c92-74824a1e0c8c",
+    "fecha_encontrada": "2026-12-21",
+    "titulo": "Chile tiene los mejores nadadores en aguas heladas, los mejores astrónomos del mundo y un escorpión que brilla en el Atacama: ¿somos campeones de cosas que nadie sabe que existen?",
+    "gancho": "Una chilena acaba de ganar el Mundial de natación en agua helada. En Marruecos. Nadie lo vio por tele.",
+    "por_que_conversar": "Chile acumula campeonatos, récords y descubrimientos en disciplinas y categorías tan específicas que el 99% de la población ni sabe que existen. Da para hacer un repaso absurdo de los logros más improbables del país ('campeones mundiales de nadar en agua que congela', 'mejores cielos del planeta', 'escorpión fluorescente exclusivo') y preguntar qué hace el chileno promedio con ese orgullo patrio cuando no puede explicarle a nadie de qué está orgulloso exactamente.",
+    "categoria": "observacional",
+    "basado_en": "Noticia de Carmen Ortega ganando el Mundial de aguas gélidas (diciembre 2026) + patrón de logros chilenos en disciplinas ultra nicho",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "c09c8187-c9fe-456c-8834-8818ede4d8b9",
+    "fecha_encontrada": "2026-12-21",
+    "titulo": "El silencio incómodo colectivo como deporte nacional: ¿hay algo más chileno que quedarse mudo justo cuando más te necesitan?",
+    "gancho": "Cinco ministros y un subsecretario se miraron las caras en vivo durante varios segundos sin decir nada. Y todos ganan más de 8 millones al mes.",
+    "por_que_conversar": "El 'momento The Office' de los ministros es el disparador de un tema profundamente cotidiano: el chileno tiene un superpoder para quedarse callado en el peor momento posible. Da para hablar de las situaciones clásicas donde el silencio chileno aparece (la reunión de trabajo, la pregunta del profe, la pelea en pareja, la junta de vecinos) y preguntarse si esto es una estrategia inconsciente o simplemente el modo por defecto del país cuando no hay respuesta disponible.",
+    "categoria": "observacional",
+    "basado_en": "Video viral del 20 de diciembre 2026 donde cinco autoridades chilenas se quedan en silencio ante una pregunta de periodista + fenómeno cultural del silencio chileno",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
   }
 ]

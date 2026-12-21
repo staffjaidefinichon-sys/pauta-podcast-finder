@@ -10734,5 +10734,57 @@
     "semana": "2026-12-23",
     "estado": "aprobada",
     "origen": "manual"
+  },
+  {
+    "id": "b54cd311-2bad-4f62-adee-29bd059acd2c",
+    "fecha_encontrada": "2026-12-21",
+    "titular": "Todo el norte de Chile armó un operativo OVNI en redes... y era un cohete chino",
+    "resumen": "La noche del 20 de diciembre, habitantes de Iquique, Calama, Antofagasta y Coquimbo inundaron las redes con videos de un 'objeto luminoso triangular' volando sobre el desierto. La Red Geocientífica de Chile tuvo que salir a aclarar que era el cohete chino Long March 8A, lanzado a las 21:40 horas.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/21/reportan-avistamiento-de-ovni-en-ciudades-del-norte-de-chile-se-trataria-de-cohete-chino.shtml",
+    "por_que_humor": "El norte entero entró en modo 'llegaron los alienígenas' y la explicación fue simplemente 'China lanzó un cohete'. Da para preguntar por qué Chile siempre tiene la explicación más mundana para el misterio más dramático, y para imaginar la cara del que ya había llamado a su mamá a avisarle.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "319a1058-5cec-4c4b-a24a-2cd86373b8c0",
+    "fecha_encontrada": "2026-12-21",
+    "titular": "Chofer borracho con 17.100 huevos de contrabando: lo delató el aliento en la frontera de Tarapacá",
+    "resumen": "Carabineros de Huara detuvo un furgón en la ruta Colchane-Pisiga y encontró 17.100 huevos bolivianos sin documentación. El conductor, además de contrabandista, iba manejando en estado de ebriedad, y ya tenía detenciones anteriores por exactamente lo mismo.",
+    "fuente": "La Cuarta",
+    "url": "https://www.lacuarta.com/chile/noticia/el-chofer-hablo-y-su-aliento-lo-delato-carabineros-incauta-mas-de-17-mil-huevos-de-contrabando-durante-fiscalizacion/",
+    "por_que_humor": "El crimen más específico del año: arriesgar la libertad para pasar huevos de contrabando, manejando curado, con antecedentes exactamente iguales. Da para preguntar cuánto vale un huevo boliviano en el mercado negro chileno y si el plan era revenderlos en alguna ferias de Iquique.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "9cdfa71a-8fbc-4693-8d8d-6849c8badc17",
+    "fecha_encontrada": "2026-12-21",
+    "titular": "Cinco ministros y un subsecretario chilenos se quedan en silencio TV ante una pregunta técnica básica: el 'momento The Office' del año",
+    "resumen": "En una conferencia de prensa del 20 de diciembre en Senapred, una periodista preguntó por los monitoreos del río Mapocho contaminado. Cinco autoridades se miraron las caras durante varios segundos sin que nadie tomara el micrófono, en una escena que se viralizó en horas.",
+    "fuente": "La Cuarta",
+    "url": "https://www.lacuarta.com/chile/noticia/cuanto-ganan-los-ministros-que-quedaron-en-silencio-ante-pregunta-por-derrame-en-el-rio-mapocho/",
+    "por_que_humor": "El silencio incómodo colectivo de cinco personas que ganan más de 8 millones al mes ante una pregunta técnica básica es el momento The Office más puro que ha dado la televisión chilena en años. Da para preguntar si existe un récord Guinness de silencio ministerial y cuántos segundos exactamente dura 'no sé nada' en Chile.",
+    "categoria": "observacional",
+    "region": "chile",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "764c0102-f4dd-40ed-a05e-7977df9f87d4",
+    "fecha_encontrada": "2026-12-21",
+    "titular": "Francia bate récord navideño con 8.300 bastones de caramelo en un árbol de Navidad: le ganaron a Ohio por casi 2.000",
+    "resumen": "Voluntarios del pueblo alsaciano de Sélestat, Francia, pusieron 8.300 bastones de caramelo en un árbol de Navidad, superando el récord anterior de Ohio, que tenía 6.425. El árbol en cuestión es el árbol de Navidad más antiguo del mundo, datado en 1521.",
+    "fuente": "The Odd Brief",
+    "url": "https://theoddbrief.com/",
+    "por_que_humor": "Un pueblo francés decidió que su gran contribución a la humanidad en 2026 sería poner más bastones de caramelo que nadie en un árbol. Da para imaginar la reunión de planificación municipal ('este año le ganamos a los americanos') y para preguntar quién contó uno por uno los 8.300 caramelos.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
   }
 ]
