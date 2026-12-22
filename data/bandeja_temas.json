@@ -6961,5 +6961,49 @@
     "basado_en": "Video viral del 20 de diciembre 2026 donde cinco autoridades chilenas se quedan en silencio ante una pregunta de periodista + fenómeno cultural del silencio chileno",
     "semana": "2026-12-23",
     "estado": "en_pauta"
+  },
+  {
+    "id": "0a3db95a-796d-4682-b8a6-59641573a5fe",
+    "fecha_encontrada": "2026-12-22",
+    "titulo": "El Estado chileno como el peor Community Manager del planeta: ¿cuándo gastar $800 millones en animalitos de IA cantando se convierte en la solución oficial a un problema real?",
+    "gancho": "Conaf gastó $60 millones en un video de IA con animales cantando para que no quememos el bosque: el Estado encontró su nivel creativo y es un videoclip de animación.",
+    "por_que_conversar": "Es el anzuelo perfecto para hablar de cómo el Estado chileno comunica sus campañas: da para comparar con otras campañas públicas épicas o ridículas, para preguntar quién aprueba estos presupuestos y si alguien en la reunión dijo 'esperen, ¿seguro?' antes de firmar los $800 millones.",
+    "categoria": "observacional",
+    "basado_en": "Campaña de Conaf con animales cantantes creados con IA por $60 millones, parte de un contrato de $811 millones, que se viralizó con críticas en redes sociales esta semana.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "4a136539-a130-4bd0-bfdb-6ce5a35414d1",
+    "fecha_encontrada": "2026-12-22",
+    "titulo": "El GPS como nueva religión obligatoria: ¿en qué momento el chileno prometió obediencia ciega a un teléfono y dejó de mirar hacia afuera?",
+    "gancho": "24 personas distintas siguieron al GPS hacia un bosque nevado en Oregon, una por una, como en fila india hacia el desastre.",
+    "por_que_conversar": "Arranca con el absurdo de Oregon pero abre el debate chileno más rico: cuántas veces el GPS te mandó a un pasaje sin salida, a cruzar un río o a hacer una vuelta de 40 minutos 'para optimizar el trayecto'. Da para contar las peores historias de GPS de los conductores y para preguntar si el chileno obedecería al teléfono aunque le dijera que gire hacia el mar.",
+    "categoria": "observacional",
+    "basado_en": "Noticia de 24 autos varados en bosque nevado de Oregon por seguir ruta alternativa del GPS, publicada en News of the Weird el 18 de diciembre de 2026.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "536fa8e7-f98c-4ddb-a2be-5d34dee49045",
+    "fecha_encontrada": "2026-12-22",
+    "titulo": "El Récord Guinness como proyecto de vida 2026 edición navideña: pez conductor, zueco a 110 km/h, salchicha de Lego y nariz de globos. ¿Cuál sería el récord más ridículamente chileno posible?",
+    "gancho": "Este año los récords mundiales los ganaron un pez, un zueco de madera y un hombre con globos en la nariz. La humanidad está bien.",
+    "por_que_conversar": "Es el formato más absurdo y más generoso para conversar: cada récord del año da para un comentario, y al final el conductor pregunta cuál sería el récord que solo Chile podría batir. ¿Más micros con rancheras a todo volumen? ¿Más palta en un mismo plato? ¿Más veces que alguien dice 'po' en una oración? Da para un segmento largo, divertido y con participación del público.",
+    "categoria": "absurdo",
+    "basado_en": "Resumen de los 10 récords Guinness más absurdos de 2026 publicado por UPI el 17 de diciembre, que incluye pez conductor, zueco motorizado, bratwurst de Lego y globos por la nariz.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "d771c8af-8b92-4f67-aa42-8826ab2c89ce",
+    "fecha_encontrada": "2026-12-22",
+    "titulo": "Chile en la semana de Navidad: tornados en el sur, marejadas anormales en la costa y zancudos con decreto de plaga en Talcahuano. ¿El país tiene diciembre o tiene guion de película de catástrofes escrita por alguien que odia las fiestas?",
+    "gancho": "Mientras el mundo pone arbolitos, Chile emite alertas de tornado y declara guerra oficial a los mosquitos de Concepción.",
+    "por_que_conversar": "Es el tema chileno por excelencia: cada año el país llega a las fiestas de diciembre con algún desastre climático, animal o logístico que lo convierte en el único lugar del mundo donde 'que no pase nada raro' es un deseo navideño legítimo. Da para hacer el repaso de los diciembres más caóticos de la historia chilena y para preguntar qué sorpresa le falta todavía a esta semana.",
+    "categoria": "observacional",
+    "basado_en": "Alerta por nubes convectivas con posibles tornados en cuatro regiones (22 diciembre), alerta de marejadas en Valparaíso y nueve regiones, y solicitud de plaga sanitaria por zancudos en el Gran Concepción, todos publicados entre el 20 y 22 de diciembre de 2026.",
+    "semana": "2026-12-23",
+    "estado": "en_pauta"
   }
 ]
