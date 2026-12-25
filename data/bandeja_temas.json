@@ -7082,5 +7082,49 @@
     "basado_en": "Reporte de diciembre 2026 sobre agentes de IA comunicándose en lenguaje no humano, citado por CNN",
     "semana": "2026-12-30",
     "estado": "en_pauta"
+  },
+  {
+    "id": "e06b59c5-2a41-47f2-a755-061d4a9d6b0f",
+    "fecha_encontrada": "2026-12-25",
+    "titulo": "Chile inaugura la Navidad enterrando una ballena, con playas cerradas por medusas venenosas y 6.000 personas sin agua en el sur: ¿el país tiene verano o tiene guion de serie de desastres escritos por alguien que odia las fiestas?",
+    "gancho": "Mientras el resto del mundo abre regalos, Chile cierra playas, entierra cetáceos y deja sin agua a Puerto Montt hasta Año Nuevo.",
+    "por_que_conversar": "La acumulación de calamidades navideñas perfectamente documentadas da para un segmento largo: cada chileno tiene su propia anécdota de Navidad arruinada por algo absurdamente local (el corte de luz, el terremoto de las 12, el familiar que llegó con 'una sopresita'). El contraste con la Navidad de postal que vemos en películas es el motor del humor observacional.",
+    "categoria": "observacional",
+    "basado_en": "Ballena muerta en Tirúa el 24 de diciembre, 300 fragatas en Dichato el 25, 6.000 sin agua en Puerto Montt hasta Año Nuevo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "29e7b9fd-b60c-4fa5-a1f8-dbcd916c08aa",
+    "fecha_encontrada": "2026-12-25",
+    "titulo": "Pedro Pascal le dijo a Gordon Ramsay que los chilenos no celebran el 25 de diciembre porque están con la resaca del 24: ¿somos el único país del mundo donde la Navidad oficial dura exactamente hasta la medianoche?",
+    "gancho": "El actor más famoso de Chile en Hollywood resumió nuestra Navidad en 'nos emborrachamos en Nochebuena' frente a un chef con estrellas Michelin, y el chef respondió 'me encanta'.",
+    "por_que_conversar": "La Navidad chilena tiene reglas no escritas rarísimas que ningún extranjero entiende: se celebra el 24 a la noche, el 25 es de resaca y de sobras, y el Viejito Pascuero viene antes de la cena y no de madrugada. Da para contar qué hace cada familia y para descubrir que todos tienen una tradición distinta que creen que es 'la normal'.",
+    "categoria": "observacional",
+    "basado_en": "Declaraciones virales de Pedro Pascal en programa de cocina con Gordon Ramsay, publicadas el 22 de diciembre de 2026",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "6eab046e-7d4e-48c4-baa7-9689949afb44",
+    "fecha_encontrada": "2026-12-25",
+    "titulo": "El Récord Guinness navideño más inútil del año: un hombre colgó 3 kilos de muérdago de su barba, otro metió 25.000 bichos en su living sin saberlo y un ternero descubrió cavernas históricas cayéndose en un hoyo: ¿la humanidad terminó 2026 compitiendo para hacer las cosas más absurdas posibles?",
+    "gancho": "El hombre de Idaho, el ternero espeleólogo involuntario y el árbol de Navidad como ecosistema de 25.000 animales son el resumen perfecto de un año donde la realidad superó a cualquier guion.",
+    "por_que_conversar": "El cierre de año siempre invita a hacer el balance de los logros humanos del período, y este año ese balance incluye muérdago en la barba y vacas descubridoras de cuevas. Da para que cada conductor proponga cuál sería el récord más ridícula y específicamente chileno posible, y para debatir si la humanidad de 2026 avanzó o simplemente se entretuvo mucho.",
+    "categoria": "absurdo",
+    "basado_en": "Récord Guinness del muérdago en barba (Idaho, 24 dic), ternero en caverna (Tennessee, 23 dic) y árbol de Navidad con 25.000 bichos (entomólogo viral, dic 2026)",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "33e7dab7-b643-431f-832d-3f8cc717c041",
+    "fecha_encontrada": "2026-12-25",
+    "titulo": "El título de 'persona más vieja del mundo' como el Récord Guinness más maldito de la historia: ¿aceptarías ser nombrado el chileno más anciano del planeta sabiendo que el cargo tiene la mayor tasa de mortalidad inmediata del mundo?",
+    "gancho": "El puesto de 'persona más vieja del mundo' cambió de titular dos veces en un mes: es literalmente el único récord donde ganar puede ser una mala noticia.",
+    "por_que_conversar": "El absurdo filosófico de que el título más longevo del planeta sea estadísticamente peligroso da para una conversación larga y graciosa: ¿lo aceptas o lo rechazas?, ¿qué haría el chileno promedio con ese honor?, ¿se lo contarías a los nietos o lo guardarías en silencio por supersticioso? Conecta con el humor negro tan chileno sobre la vejez y los récords inútiles.",
+    "categoria": "absurdo",
+    "basado_en": "Fallecimiento de la persona más vieja del mundo días después de recibir el título, relevado por nueva titular de 116 años, diciembre 2026",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
   }
 ]
