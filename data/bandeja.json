@@ -11085,5 +11085,57 @@
     "region": "mundo",
     "semana": "2026-12-30",
     "estado": "en_pauta"
+  },
+  {
+    "id": "5e138748-014e-44a3-b035-f95f6461c9a7",
+    "fecha_encontrada": "2026-12-27",
+    "titular": "Bañistas capturados disfrutando de las playas de Arica e Iquique en plena noche, en 'modo tropical'",
+    "resumen": "Un video viral muestra a grupos de personas bañándose en las playas del norte de Chile de madrugada, en pleno diciembre, como si fuera mediodía. Las imágenes recorren redes con el hashtag 'modo tropical'.",
+    "fuente": "Chilevision",
+    "url": "https://www.chilevision.cl/noticias/viral/viral-modo-tropical-captan-a-banistas-disfrutando-de-las-playas-de-arica-e-iquique-en-plena-noche/",
+    "por_que_humor": "El nortino en su hábitat natural: el calor de 30°C a las 2 AM es suficiente justificación para meterse al mar en pijama. Da para preguntar si existe alguna hora del día en que un ariqueño considere que hace 'demasiado calor para bañarse' o si eso es conceptualmente imposible.",
+    "categoria": "observacional",
+    "region": "chile",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "7579d1d4-c6e2-4675-a0dd-eb1944008d7a",
+    "fecha_encontrada": "2026-12-27",
+    "titular": "Santiago podría alcanzar 37°C en el último día del año mientras el norte vive 'noches tropicales' sin bajar de 24°C",
+    "resumen": "La Dirección Meteorológica de Chile emitió alerta por calor extremo para cuatro regiones, con proyecciones de hasta 37°C en Santiago para el 31 de diciembre. En el norte, las temperaturas no bajan ni de madrugada.",
+    "fuente": "El Boyal Día / DMC",
+    "url": "https://www.elboyaldia.cl/noticia/sociedad/chile-bajo-noches-tropicales-las-regiones-donde-el-calor-tampoco-dara-descanso-de-m",
+    "por_que_humor": "Chile va a recibir el Año Nuevo con 37°C en Santiago: el país que tiene el desierto más árido del mundo, glaciares patagónicos y ahora también Año Nuevo con calor de horno. Da para preguntar si alguien va a prender fuegos artificiales o si la atmósfera ya se encarga sola.",
+    "categoria": "observacional",
+    "region": "chile",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "e28e0dee-7951-4b1a-a855-f759b86bfbed",
+    "fecha_encontrada": "2026-12-27",
+    "titular": "Gato sordo en Reino Unido bate el Récord Guinness al gato con el maullido más fuerte del mundo: 82,7 decibeles",
+    "resumen": "El gato 'Donut', un felino sordo británico, fue medido oficialmente por Guinness World Records con un maullido de 82,7 decibeles, equivalente a una aspiradora a máxima potencia, convirtiéndose en el gato más ruidoso del planeta.",
+    "fuente": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/22/guinness-world-record-loudest-cat-deaf-donut/",
+    "por_que_humor": "El gato MÁS RUIDOSO del mundo es sordo: no puede escuchar sus propios maullidos y por eso no tiene inhibición alguna. Es la metáfora más perfecta del año para cualquier persona que hable muy fuerte sin darse cuenta. Da para preguntar qué vecino chileno cumple los mismos requisitos para ese récord.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "5329ce46-0570-4586-b321-c5bf3020a295",
+    "fecha_encontrada": "2026-12-27",
+    "titular": "Un veterano de la NFL encontró en las instalaciones de su equipo un emu suelto que nadie sabe cómo llegó ahí y la policía de Kentucky busca al dueño",
+    "resumen": "Las autoridades de Kentucky capturaron un emu que deambulaba sin dueño conocido en la zona, en el último de una serie de episodios de animales exóticos apareciendo en lugares absolutamente inesperados en Estados Unidos.",
+    "fuente": "UPI",
+    "url": "https://www.upi.com/Odd_News/2026/12/22/loose-emu-wrangled-Kentucky/",
+    "por_que_humor": "El emu es el animal con más carácter del mundo y nadie sabe cómo llegó a Kentucky. Da para preguntar si viajó solo, si alguien lo perdió en la autopista o si simplemente decidió que necesitaba un cambio de vida y eligió el estado equivocado.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
   }
 ]
