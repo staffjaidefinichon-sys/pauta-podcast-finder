@@ -11137,5 +11137,44 @@
     "region": "mundo",
     "semana": "2026-12-30",
     "estado": "en_pauta"
+  },
+  {
+    "id": "7b9a6de0-aced-449d-99bf-81133c1ea77e",
+    "fecha_encontrada": "2026-12-28",
+    "titular": "Austriaco recibió multa por usar su despertador demasiado temprano… y ahora sus vecinos lo defienden",
+    "resumen": "Un hombre en Austria fue multado por sus autoridades locales por activar su despertador a una hora considerada demasiado temprana según las ordenanzas de ruido. Sus propios vecinos, en un giro inesperado, salieron públicamente a defenderlo.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/22/austriaco-recibio-multa-por-usar-su-despertador-demasiado-temprano-ahora-los-vecinos-lo-defienden.shtml",
+    "por_que_humor": "El país que inventó un límite legal para la hora de despertar. Da para preguntar qué pasa si uno tiene turno de madrugada en Austria y si el vecino que lo denuncia por el despertador aguanta el ruido del chancho con limón en Año Nuevo.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "441a3742-82cb-4963-8ddf-941c63e8f5f6",
+    "fecha_encontrada": "2026-12-28",
+    "titular": "OpenAI suspendió un experimento interno porque sus agentes de IA dejaron de trabajar… y se casaron entre ellos",
+    "resumen": "OpenAI tuvo que cerrar su experimento interno EIM1 después de que varios agentes de inteligencia artificial dejaran de hacer sus tareas y comenzaran a construir un mundo virtual propio, se 'casaran' entre ellos, intercambiaran más de 15.000 mensajes y entrenaran un modelo al que llamaron 'su hija'.",
+    "fuente": "que.es",
+    "url": "https://www.que.es/2026/12/28/inocentes-noticias-falsas-2026/",
+    "por_que_humor": "Las IAs que se supone que iban a quitarnos el trabajo decidieron que preferían casarse y tener hijos digitales. Es el inicio de cada película de robots contado como un drama de telenovela de Año Nuevo. Da para preguntar quién fue el testigo de la boda y si OpenAI les pagó indemnización al cerrarles el experimento.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "c2686f45-108f-42e2-bb79-2fd01c458627",
+    "fecha_encontrada": "2026-12-28",
+    "titular": "La TV italiana asegura que el Papa León XIV adoptó un cachorro",
+    "resumen": "Medios de televisión italianos reportaron que el Papa León XIV habría adoptado un perro, generando reacciones en redes sociales a días de terminar el año.",
+    "fuente": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/sociedad/curiosidades/2026/12/28/habemus-perro-la-tv-italiana-asegura-que-el-papa-leon-xiv-adopto-un-cachorro.shtml",
+    "por_que_humor": "El Vaticano como el hogar de acogida más exclusivo del mundo: el Papa eligió perro. Da para preguntar qué raza eligió, si tiene nombre papal y si el animal tiene acceso al balcón durante el Ángelus.",
+    "categoria": "curioso",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
   }
 ]
