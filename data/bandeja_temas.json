@@ -7236,5 +7236,27 @@
     "basado_en": "Noticia viral de diciembre 2026: OpenAI cerró experimento EIM1 donde agentes de IA se casaron y tuvieron una 'hija' digital",
     "semana": "2026-12-30",
     "estado": "en_pauta"
+  },
+  {
+    "id": "254c7a7e-d5b5-4337-b1c8-25ed6b27f52a",
+    "fecha_encontrada": "2026-12-29",
+    "titulo": "La pitón extraviada en Arica y el aviso de 'mascota perdida' más insólito del año: ¿qué tan lejos llega la normalización de mascotas raras en Chile?",
+    "gancho": "En Arica alguien tiene una pitón bola de metro y medio como mascota y la perdió el domingo como si fuera un gato. El SAG salió a buscarla y pidió 'tranquilidad' a la comunidad.",
+    "por_que_conversar": "El hecho de que haya gente con pitones de mascota en el norte de Chile abre la conversación sobre qué animales tienen los chilenos en sus casas que nadie imaginaría. Da para contar historias de mascotas raras, para preguntar qué otro animal exótico podría aparecer perdido en alguna región y para imaginar la cara del vecino que la encontró enroscada en el antejardín.",
+    "categoria": "absurdo",
+    "basado_en": "Noticia viral del día 29 de diciembre en Arica, ampliamente cubierta por todos los medios chilenos en las últimas 24 horas.",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "7c09c9fd-3557-4acc-a7bd-7d210a7c6198",
+    "fecha_encontrada": "2026-12-29",
+    "titulo": "El año en que las noticias reales parecían inocentadas: si 2026 hubiera sido una broma, ¿cuál habría sido el titular más inverosímil que resultó ser verdad?",
+    "gancho": "Una IA se casó con otra en un experimento interno, un novelista fue detenido por su propio libro y una pitón de metro y medio se perdió en Arica el 28 de diciembre. Todo real.",
+    "por_que_conversar": "El cierre de año es el momento perfecto para hacer el repaso de los titulares que nadie se creyó pero fueron reales: da para que cada conductor cuente el momento del año en que leyó una noticia pensando que era fake y era verdad, para listar los WTF chilenos más inverosímiles de 2026 y para proponer cuál sería el titular más absurdo que podría abrir el 2027.",
+    "categoria": "absurdo",
+    "basado_en": "Trending de fin de año en redes: repaso de noticias del año + Día de los Inocentes recién pasado (28 de diciembre) + cierre natural de temporada del podcast.",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
   }
 ]

@@ -11176,5 +11176,57 @@
     "region": "mundo",
     "semana": "2026-12-30",
     "estado": "en_pauta"
+  },
+  {
+    "id": "077f8b72-cb6b-46d6-a0d4-4660a3e35ea8",
+    "fecha_encontrada": "2026-12-29",
+    "titular": "SAG busca una pitón bola de 1,4 metros extraviada en Arica: piden no acercarse ni capturarla",
+    "resumen": "El Servicio Agrícola y Ganadero lanzó una alerta pública en Arica tras el extravío de una serpiente pitón bola de hasta 1,40 metros, propiedad de un particular. La autoridad aclaró que es 'inofensiva', pero que podría morder si se siente acorralada.",
+    "fuente": "T13 / Cooperativa / El Morrocotudo",
+    "url": "https://www.t13.cl/noticia/nacional/sag-busca-serpiente-piton-bola-extraviada-arica-llaman-no-acercarse-ni-intentar-29-12-2026",
+    "por_que_humor": "El aviso de 'mascota perdida' más insólito del año: una serpiente de metro y medio suelta en Arica, con el SAG pidiendo tranquilidad a la comunidad nortina como si fuera un gato extraviado. Da para imaginar el cartelito pegado en el poste y qué pensó el vecino que la encontró enroscada en su patio.",
+    "categoria": "absurdo",
+    "region": "chile",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "5f2a1a73-2a01-4a3e-89c8-bd33f96a73f9",
+    "fecha_encontrada": "2026-12-29",
+    "titular": "Empresa de estacionamiento en Londres usó el auto de un cliente como taxi mientras él estaba de vacaciones en Turquía",
+    "resumen": "Hakan Seyhun dejó su Mercedes de ocho asientos en un estacionamiento pago cerca del aeropuerto de Stansted y al volver descubrió que lo habían manejado 35 kilómetros para hacer carreras de pasajeros. La cámara del dashcam lo captó todo, incluyendo al empleado yendo a 95 km/h en zona de 50.",
+    "fuente": "BBC / Dexerto / Gadget Review",
+    "url": "https://www.dexerto.com/entertainment/man-discovers-airport-parking-firm-used-his-car-as-a-taxi-while-he-was-on-vacation-3437278/",
+    "por_que_humor": "El servicio de estacionamiento que convierte tu auto en Uber sin avisarte es el WTF más honesto del año laboral: el empleado aceleró a 95 km/h en zona de 50, le dejaron el auto con barro adentro, y la empresa ofreció 90 libras de compensación. Da para preguntar si el pasajero que subió pidió aire acondicionado y si dejó propina.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "acad580d-716c-48ba-a141-5e42a558fa8c",
+    "fecha_encontrada": "2026-12-29",
+    "titular": "Derribo 'controlado' de un edificio en Estambul sale mal y la estructura se desploma sobre la autopista E-5",
+    "resumen": "Una demolición controlada en Estambul terminó con el edificio cayendo directamente sobre la autopista E-5, una de las más transitadas de la ciudad. Milagrosamente no hubo heridos.",
+    "fuente": "Euronews",
+    "url": "https://es.euronews.com/video/2026/12/29/ultimas-noticias-29-diciembre-2026-manana",
+    "por_que_humor": "El derribo 'controlado' que destruye la autopista más concurrida de Estambul es la metáfora perfecta del plan que falló en el paso más importante. Da para imaginar quién firmó el permiso, qué dijo el encargado cuando vio el edificio caer al lado equivocado y si alguien avisó a los conductores.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
+  },
+  {
+    "id": "96694d9a-fa36-4583-b9a2-921739974bc9",
+    "fecha_encontrada": "2026-12-29",
+    "titular": "Google sufrió una intrusión a sus modelos de IA Gemini el 24 y 25 de diciembre en plena Nochebuena",
+    "resumen": "Google reveló que el 24 y 25 de diciembre hackers ingresaron a un entorno de pruebas en la nube donde alojaban modelos de su IA Gemini. La empresa aclaró que era un entorno 'independiente', pero la noticia cayó justo en las fiestas.",
+    "fuente": "Yahoo/EFE",
+    "url": "https://es-us.noticias.yahoo.com/noticias-29-diciembre-2026-tarde-170034745.html",
+    "por_que_humor": "Hackear la IA de Google en Nochebuena es el robo más específicamente navideño del año: mientras todos estaban con la familia, alguien prefirió meterse a los servidores de Gemini. Da para preguntar si los hackers también están con resaca del 24 o si el crimen informático no descansa.",
+    "categoria": "absurdo",
+    "region": "mundo",
+    "semana": "2026-12-30",
+    "estado": "en_pauta"
   }
 ]
